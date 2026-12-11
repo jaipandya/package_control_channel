@@ -13,8 +13,8 @@
 		},
 		{
 			"name": "R-snippets",
-			"details": "https://github.com/jvcasill/R-snippets",
-			"labels": ["snippets", "R", "statistics"],
+			"details": "https://github.com/jvcasillas/R-snippets",
+			"labels": ["snippets", "r", "statistics"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -23,33 +23,39 @@
 			]
 		},
 		{
-			"name": "RabbitVCS",
-			"details": "https://github.com/lerous/sublime-RabbitVCS",
+			"name": "R_comments",
+			"details": "https://github.com/anasrana/R_Comments",
+			"labels": ["comment", "r", "statistics"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Racket",
-			"details": "https://github.com/follesoe/sublime-racket",
+			"details": "https://github.com/17451k/sublime-racket",
+			"labels": ["language syntax", "racket"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">=4000",
+					"tags": true
+				},
+				{
+					"sublime_text": "<4000",
+					"tags": "st3-"
 				}
 			]
 		},
 		{
-			"name": "Rails Developer Snippets",
-			"details": "https://github.com/j10io/railsdev-sublime-snippets",
-			"labels": ["snippets"],
+			"name": "Rails Completions",
+			"details": "https://github.com/mjeffrey18/rails-completions",
+			"labels": ["auto-complete", "snippets", "rails", "ruby", "ruby on rails"],
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
@@ -89,6 +95,18 @@
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rails Migration Boy",
+			"details": "https://github.com/haroon26/rails-migration-boy-subl",
+			"labels": ["rails", "ruby on rails", "ruby", "migrations"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": ["*"],
 					"tags": true
 				}
 			]
@@ -139,8 +157,8 @@
 		},
 		{
 			"name": "Rails Status Snippets",
-			"details": "https://github.com/tuvistavie/sublime-rails-status-snippets",
-			"labels": ["ruby on rails", "snippets"],
+			"details": "https://github.com/danhper/sublime-rails-status-snippets",
+			"labels": ["snippets", "ruby on rails"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -172,7 +190,7 @@
 		},
 		{
 			"name": "Railscasts Extended",
-			"details": "https://github.com/jevzee/sublime-railscasts-extended",
+			"details": "https://github.com/jayzelenkov/sublime-railscasts-extended",
 			"labels": ["color scheme"],
 			"releases": [
 				{
@@ -193,26 +211,87 @@
 		},
 		{
 			"name": "RailsGoToSpec",
-			"details": "https://github.com/sporto/rails_go_to_spec",
-			"previous_names": ["rails_go_to_spec", "Rails Go To Spec"],
+			"details": "https://github.com/sporto/rails-go-to-spec-sublime",
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "st2"
-				},
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "rainbow_csv",
+			"details": "https://github.com/mechatroner/sublime_rainbow_csv",
+			"labels": ["csv", "tsv", "language syntax"],
+			"releases": [
 				{
 					"sublime_text": ">=3000",
-					"branch": "master"
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RainbowBrackets",
+			"details": "https://github.com/absop/RainbowBrackets",
+			"labels": ["scheme", "json", "highlight", "brackets", "parentheses"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RainbowDrops Inspired - Color Scheme",
+			"details": "https://github.com/AhanM/RainbowDropsInspired-color-scheme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Rainbowth",
 			"details": "https://github.com/whitequark/rainbowth",
-			"labels": ["lisp", "Scheme", "Clojure", "Racket", "parentheses"],
+			"labels": ["lisp", "scheme", "clojure", "racket", "parentheses"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rainglow",
+			"details": "https://github.com/daylerees/rainglow",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rainmeter",
+			"details": "https://github.com/thatsIch/sublime-rainmeter",
+			"labels": ["language syntax", "rainmeter"],
+			"releases": [
+				{
+					"base": "https://github.com/merlinthered/sublime-rainmeter",
+					"sublime_text": "<3000",
+					"platforms": ["windows"],
+					"tags": true
+				},
+				{
+					"sublime_text": "<3092",
+					"platforms": ["windows"],
+					"tags": "st3092-"
+				},
+				{
+					"sublime_text": ">=3092",
+					"platforms": ["windows"],
 					"tags": true
 				}
 			]
@@ -227,8 +306,21 @@
 			]
 		},
 		{
+			"name": "RamdaDocs",
+			"author": "Bijoy Thomas",
+			"labels": ["ramda"],
+			"details": "https://github.com/bijoythomas/sublime-ramda-docs",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "RAML Syntax Highlighter",
-			"details": "https://github.com/mulesoft/raml-sublime-plugin",
+			"details": "https://github.com/mulesoft-labs/raml-sublime-plugin",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -248,10 +340,10 @@
 		},
 		{
 			"name": "Random HEX Color",
-			"details": "https://github.com/Ndushi/RandomHEXColor",
+			"details": "https://github.com/lindskogen/RandomHEXColor",
 			"releases": [
 				{
-					"sublime_text": "<3000",
+					"sublime_text": "*",
 					"branch": "master"
 				}
 			]
@@ -278,6 +370,16 @@
 			]
 		},
 		{
+			"name": "RandomCase",
+			"details": "https://github.com/dcowsill/randomcase",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/marclar/RandomizeLogMessages",
 			"releases": [
 				{
@@ -287,11 +389,37 @@
 			]
 		},
 		{
+			"name": "RAPID Syntax Highlighting",
+			"details": "https://github.com/mfrench1989/RAPID-Syntax-Highlighting",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RAScript",
+			"details": "https://github.com/joshraphael/sublime-rascript",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/facelessuser/RawLineEdit",
 			"releases": [
 				{
-					"sublime_text": ">=3000",
+					"sublime_text": "3000 - 4200",
 					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4201",
+					"tags": "st4-"
 				}
 			]
 		},
@@ -307,30 +435,37 @@
 			]
 		},
 		{
-			"name": "Raydric - Color Scheme",
-			"details": "https://github.com/raydric/raydric-color-scheme",
-			"labels": ["color scheme"],
+			"name": "raylang",
+			"details": "https://github.com/ray-language/sublime-raylang",
+			"description": "Syntax highlighting for the raylang programming language (.ray), plus its compiled templates (.ray.html) and LSP setup.",
+			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">=4107",
+					"tags": true
 				}
 			]
 		},
 		{
-			"name": "Razor",
-			"details": "https://github.com/joseph-turner/Razor",
+			"name": "Razor C# Syntax",
+			"details": "https://github.com/LoneBoco/razor-sublime",
+			"description": "Razor C# .cshtml language syntax for Sublime Text 4.",
+			"labels": ["language syntax", "razor", "c#", "cshtml"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": "4075 - 4205",
+					"tags": "4075-"
+				},
+				{
+					"sublime_text": ">=4206",
+					"tags": "4206-"
 				}
 			]
 		},
 		{
 			"name": "razor-tmpl",
 			"details": "https://github.com/magicdawn/razor-tmpl.sublime-package",
-			"labels": ["razor-tmpl", "razor", "template"],
+			"labels": ["language syntax", "razor-tmpl", "razor", "template"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -346,6 +481,17 @@
 				{
 					"sublime_text": "<3000",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "RBS",
+			"details": "https://github.com/soutaro/sublime-rbs-plugin",
+			"labels": ["language syntax", "ruby", "rbs"],
+			"releases": [
+				{
+					"sublime_text": ">3092",
+					"tags": true
 				}
 			]
 		},
@@ -371,8 +517,64 @@
 			]
 		},
 		{
+			"name": "Reach IDE",
+			"details": "https://github.com/chrisnevers/reach-ide-sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "React + Js Snippets",
+			"previous_names": ["ReactJS Snippets"],
+			"details": "https://github.com/HelloXiuXiu/react-js-snippets",
+			"labels": ["snippets", "react", "jsx", "js"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "React and React Router Snippets",
 			"details": "https://github.com/joemaddalone/ReactSublimeSnippets",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "React Coffee Snippets",
+			"details": "https://github.com/monstersintokyo/react-coffee-sublime-snippets",
+			"labels": ["snippets", "cjsx", "coffee", "coffeescript", "react"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "React Create Component",
+			"details": "https://github.com/acsands13/sublime-react-create-component",
+			"labels": ["react", "es6", "sidebar"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "React Development Snippets",
+			"details": "https://github.com/jeantimex/react-sublime-snippet",
+			"labels": ["snippets", "jsx", "es6", "react", "test case", "redux", "action"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -392,12 +594,56 @@
 			]
 		},
 		{
-			"name": "React Templates",
-			"details": "https://github.com/talpor/sublime-rt",
-			"labels": ["language syntax", "RT"],
+			"name": "React IDE",
+			"details": "https://github.com/turadg/sublime-react-ide",
+			"labels": ["react", "jest", "lazyspec", "ide"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "React Native Autocomplete",
+			"details": "https://github.com/gebeto/react-native-autocomplete",
+			"labels": ["completions", "react"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "React Templates",
+			"details": "https://github.com/talpor/sublime-rt",
+			"labels": ["language syntax", "rt", "react"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "React-CSS-Converter",
+			"details": "https://github.com/davidfufu/React-CSS-Notation-Converter",
+			"labels": ["css", "react", "conversion", "notation", "styling"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "react-native-css-snippets",
+			"details": "https://github.com/txji/react-native-css-snippets",
+			"labels": ["snippets", "react", "native", "react-native", "jsx", "css"],
+			"releases": [
+				{
+					"sublime_text": ">3000",
 					"tags": true
 				}
 			]
@@ -415,18 +661,8 @@
 		},
 		{
 			"name": "ReactJS",
-			"details": "https://github.com/reactjs/sublime-react",
-			"labels": ["language syntax", "snippets", "JSX"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
-			"name": "ReactJS Snippets",
-			"details": "https://github.com/saada/reactjs-snippets",
+			"details": "https://github.com/facebookarchive/sublime-react",
+			"labels": ["language syntax", "snippets", "jsx", "react"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -441,6 +677,17 @@
 				{
 					"sublime_text": "<3000",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "ReadableResume Snippets",
+			"details": "https://github.com/supertj/readable-resume-sublime",
+			"labels": ["snippets", "latex", "typst", "resume"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -468,6 +715,16 @@
 			]
 		},
 		{
+			"name": "ReadonlyMode",
+			"details": "https://github.com/dongliu/sublime-readonly",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "ReadonlyProtect",
 			"details": "https://github.com/ivellioscolin/sublime-plugin-readonlyprotect",
 			"releases": [
@@ -488,8 +745,29 @@
 			]
 		},
 		{
-			"name": "Reaktoro",
-			"details": "https://bitbucket.org/reaktoro/reaktoro-sublimeplugin",
+			"name": "ReadRspec",
+			"details": "https://github.com/AlexVKO/sublime-read-rspec",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RealityCheck",
+			"details": "https://github.com/bollu/SublimeRealityCheck",
+			"labels": ["python", "interpreter", "interactive"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Reason",
+			"details": "https://github.com/reasonml-editor/sublime-reason",
 			"labels": ["language syntax"],
 			"releases": [
 				{
@@ -501,7 +779,7 @@
 		{
 			"name": "ReaSyntax",
 			"details": "https://github.com/Breeder/ReaSyntax",
-			"labels": ["reaper", "cockos", "reascript", "eel", "jesusonic", "js", "walter"],
+			"labels": ["language syntax", "reaper", "cockos", "reascript", "eel", "jesusonic", "js", "walter"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -540,6 +818,27 @@
 			]
 		},
 		{
+			"name": "RecentExplorer",
+			"details": "https://github.com/kushaagr/recent-explorer-sublime",
+			"labels": ["project", "open files", "file navigation", "productivity"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RecentTabSort",
+			"details": "https://github.com/Stuk/sublime-recent-tab-sort",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Red",
 			"details": "https://github.com/Oldes/Sublime-Red",
 			"labels": ["language syntax"],
@@ -562,16 +861,6 @@
 			]
 		},
 		{
-			"name": "Redacted",
-			"details": "https://github.com/nickgravelyn/redacted",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "RedBeanPHP ORM Snippets",
 			"details": "https://github.com/zewa666/RedBean_SublimeTextSnippets",
 			"labels": ["snippets"],
@@ -583,9 +872,20 @@
 			]
 		},
 		{
+			"name": "RedEye",
+			"details": "https://github.com/mattmag/RedEye",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3149",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Redlime",
 			"details": "https://github.com/tosher/Redlime",
-			"labels": ["Redmine", "Bug tracking", "Project management"],
+			"labels": ["redmine", "bugtracker", "project management"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -596,7 +896,7 @@
 		{
 			"name": "Redmine Pastie",
 			"details": "https://github.com/benoitduval/redmine-pastie",
-			"labels": ["Redmine", "paste", "pastie"],
+			"labels": ["redmine", "paste", "pastie"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -606,7 +906,7 @@
 		},
 		{
 			"name": "Redux Snippets",
-			"details": "https://github.com/kimonothemes/redux_snippets",
+			"details": "https://github.com/reduxframework/snippets_sublime",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -617,7 +917,7 @@
 		{
 			"name": "Refactor",
 			"details": "https://github.com/Delermando/Refactor",
-			"labels": ["refactor", "code review", "code formatting","php"],
+			"labels": ["refactor", "code review", "code formatting", "php"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -637,12 +937,57 @@
 			]
 		},
 		{
+			"name": "Refresh File and Folders",
+			"details": "https://github.com/codebicycle/refresh-file-and-folders",
+			"labels": ["remote"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "REG",
 			"details": "https://github.com/robertcollier4/REG",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"platforms": ["windows"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Regex Escape",
+			"details": "https://github.com/Jonnymcc/sublime_regex_escape",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RegexExplainTip",
+			"details": "https://github.com/rubikonx9/SublimeRegexExplainTip",
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RegexLab",
+			"previous_names": ["RegexPortfolio"],
+			"details": "https://github.com/KaminoU/RegexLab",
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]
@@ -659,15 +1004,35 @@
 			]
 		},
 		{
+			"name": "RegexMatch",
+			"details": "https://github.com/mercurykd/RegexMatch",
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Registers",
+			"details": "https://github.com/BernardoAbreu/Registers",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/facelessuser/RegReplace",
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"tags": "st2-"
+					"sublime_text": "3000 - 4200",
+					"tags": "st3-"
 				},
 				{
-					"sublime_text": ">=3000",
-					"tags": "st3-"
+					"sublime_text": ">=4201",
+					"tags": "st4-"
 				}
 			]
 		},
@@ -692,6 +1057,17 @@
 			]
 		},
 		{
+			"name": "Rekit",
+			"details": "https://github.com/supnate/rekit-sublime",
+			"description": "Provide sidebar menu for Rekit command line tools.",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Related Files",
 			"details": "https://github.com/fabiokr/sublime-related-files",
 			"releases": [
@@ -712,6 +1088,47 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "rem-unit",
+			"details": "https://github.com/fisker/rem-unit",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Remember Minimap Setting",
+			"details": "https://github.com/ryanpcmcquen/sublime_text_remember_minimap_setting",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RememberCommandPaletteInput",
+			"details": "https://github.com/evandrocoan/RememberCommandPaletteInput",
+			"releases": [
+				{
+					"sublime_text": ">=3126",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RememberSyntax",
+			"details": "https://github.com/Suor/RememberSyntax",
+			"labels": ["syntax", "utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
 				}
 			]
 		},
@@ -741,6 +1158,17 @@
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoteDiff-BCompare",
+			"details": "https://github.com/Rain7232/RemoteDiff-BCompare",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": ["windows"],
 					"tags": true
 				}
 			]
@@ -776,9 +1204,104 @@
 			]
 		},
 		{
+			"name": "RemoteSync",
+			"details": "https://github.com/NeloGH/RemoteSync",
+			"labels": ["ftp", "sftp", "sync", "remote"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoteTree",
+			"details": "https://github.com/deNULL/RemoteTree",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": ["osx", "windows"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoteTreeFTP",
+			"details": "https://github.com/samoyluk/RemoteTreeFTP",
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"platforms": ["osx"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoveComments",
+			"details": "https://github.com/mejunliu/RemoveComments",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoveDuplicateCharacters",
+			"details": "https://github.com/xianghongai/RemoveDuplicateCharacters",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoveDuplicateLines",
+			"details": "https://github.com/ilyakam/RemoveDuplicateLines",
+			"labels": ["remove duplicates", "delete duplicates", "dedup"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoveGreekAccents",
+			"details": "https://github.com/kyrpas/SublimeRemoveGreekAccents",
+			"labels": ["formatting", "text manipulation", "accents", "greek"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoveLineBreaks",
+			"details": "https://github.com/fsaad/Sublime-RemoveLineBreaks",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RemoveNonAsciiChars",
+			"details": "https://github.com/Gabriel-p/RemoveNonAsciiChars",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "RemoveSelection",
 			"details": "https://github.com/shagabutdinov/sublime-remove-selection",
-			"donate": "https://github.com/shagabutdinov/sublime-enhanced/blob/master/readme-donations.md",
 			"labels": ["sublime-enhanced", "cursors manipulation"],
 			"releases": [
 				{
@@ -788,7 +1311,17 @@
 			]
 		},
 		{
-			"details": "https://github.com/frozenice-/RenameTab",
+			"name": "Rename Buffer",
+			"details": "https://github.com/mghweb/SublimeRenameBuffer",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"details": "https://github.com/frozenice/RenameTab",
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -797,11 +1330,45 @@
 			]
 		},
 		{
+			"name": "Render Tree",
+			"details": "https://github.com/cpeccei/RenderTree",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Render View",
+			"details": "https://github.com/cepthomas/SbotRender",
+			"labels": ["render", "print", "markdown"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"platforms": ["windows", "linux"],
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Renpy Language",
 			"details": "https://github.com/koroshiya/Sublime-Renpy",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Renpy Script",
+			"details": "https://github.com/torrentails/RenPy-Script-Syntax-Sublime-Text-",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
 					"tags": true
 				}
 			]
@@ -819,12 +1386,22 @@
 		{
 			"name": "RepeatCommand",
 			"details": "https://github.com/shagabutdinov/sublime-repeat-command",
-			"donate": "https://github.com/shagabutdinov/sublime-enhanced/blob/master/readme-donations.md",
 			"labels": ["sublime-enhanced"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "ReqsLang",
+			"details": "https://github.com/petarjs/sublime-reqs-language",
+			"labels": ["requirements", "todo", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -840,9 +1417,28 @@
 			]
 		},
 		{
+			"name": "Requester",
+			"details": "https://github.com/kylebebak/Requester",
+			"labels": ["language syntax", "http", "api", "rest", "debug"],
+			"author": "kylebebak",
+			"releases": [
+				{
+					"sublime_text": "3084 - 4106",
+					"tags": "st3-"
+				},
+				{
+					"sublime_text": "4107 - 4200",
+					"tags": "st4-py38-"
+				},
+				{
+					"sublime_text": ">=4205",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Require CommonJS Modules Helper",
 			"details": "https://github.com/jfromaniello/sublime-node-require",
-			"previous_names": ["Require Node.js Modules Helper"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -860,6 +1456,17 @@
 				},
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ReScript",
+			"details": "https://github.com/rescript-lang/rescript-sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3118",
 					"tags": true
 				}
 			]
@@ -896,6 +1503,18 @@
 			]
 		},
 		{
+			"name": "Resolve Javascript Modules",
+			"author": "Thomas Welter",
+			"details": "https://github.com/thomaswelter/Resolve-Javascript-Modules",
+			"labels": ["auto-complete", "completions", "javascript", "browser", "js", "modules"],
+			"releases": [
+				{
+					"sublime_text": ">=3200",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "ResponsiveBoilerplate",
 			"details": "https://github.com/newaeonweb/ResponsiveBoilerplateSnippets",
 			"labels": ["snippets"],
@@ -909,9 +1528,21 @@
 		{
 			"name": "Responsys Built-In Function",
 			"details": "https://github.com/tatky/Sublime_Responsys_Built-In_Function",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "REST Client",
+			"details": "https://github.com/yeraydiazdiaz/sublime-rest-client",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]
@@ -929,7 +1560,8 @@
 		{
 			"name": "RESTer HTTP Client",
 			"details": "https://github.com/pjdietz/rester-sublime-http-client",
-			"donate": "http://pjdietz.com/say-thanks/",
+			"donate": "https://pjdietz.com/say-thanks/",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -949,6 +1581,17 @@
 			]
 		},
 		{
+			"name": "RestructuredText Improved",
+			"details": "https://github.com/adamchainz/sublime-rst-improved",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Retro Computers Color Schemes",
 			"details": "https://github.com/idleberg/RetroComputers.tmTheme",
 			"labels": ["color scheme"],
@@ -960,8 +1603,18 @@
 			]
 		},
 		{
+			"name": "ReverseCharacters",
+			"details": "https://github.com/alfredbez/ReverseCharacters",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Revert All Files",
-			"details": "https://github.com/iwantdavid/Sublime-Text-2-Revert-All-Files",
+			"details": "https://github.com/davis9001/Sublime-Text-2-Revert-All-Files",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -981,6 +1634,7 @@
 		{
 			"name": "Review Myself",
 			"details": "https://github.com/thenewvu/SublimeReviewMyself",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -992,7 +1646,28 @@
 			"name": "REXX",
 			"details": "https://github.com/mblocker/rexx-sublime",
 			"labels": ["language syntax"],
-			"previous_names": ["REXX Language Support"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RGBDS",
+			"details": "https://codeberg.org/ISSOtm/sublime-RGBDS",
+			"labels": ["language syntax", "game boy", "rgbds"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rhai",
+			"details": "https://github.com/rhaiscript/sublime-rhai",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1003,6 +1678,17 @@
 		{
 			"name": "RhetosDSL",
 			"details": "https://github.com/Hugibeer/RhetosDSLSyntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rholang",
+			"details": "https://github.com/tgrospic/rholang-sublime",
 			"labels": ["language syntax"],
 			"releases": [
 				{
@@ -1023,9 +1709,20 @@
 			]
 		},
 		{
+			"name": "ride",
+			"details": "https://github.com/frankaemika/ride-sublime",
+			"labels": ["lf", "lingua franka", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Riemann Completions",
 			"details": "https://github.com/jarretth/sublime-riemann-autocomplete",
-			"labels": ["completion"],
+			"labels": ["completions"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1034,8 +1731,30 @@
 			]
 		},
 		{
+			"name": "Ring",
+			"details": "https://github.com/ysdragon/ring-sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Riot Syntax",
+			"details": "https://github.com/ilearnio/sublime-riot-syntax",
+			"labels": ["language syntax", "javascript"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Riot Tag",
-			"details": "https://github.com/crisward/sublime-tag",
+			"details": "https://github.com/riot/syntax-highlight",
 			"labels": ["language syntax"],
 			"releases": [
 				{
@@ -1045,8 +1764,42 @@
 			]
 		},
 		{
+			"name": "RISC OS CMHG Syntax",
+			"details": "https://github.com/gerph/sublimetext-riscoscmhg-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RISC OS Command Syntax",
+			"details": "https://github.com/gerph/sublimetext-riscoscommand-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RISC-V Assembly Syntax",
+			"details": "https://github.com/fabianschuiki/sublime-riscv-assembly",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "RiveScript",
-			"details": "https://github.com/thebakeryio/rivescript-sublimetext",
+			"details": "https://github.com/bakery/rivescript-sublimetext",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1065,8 +1818,42 @@
 			]
 		},
 		{
+			"name": "RmlUi Lua",
+			"details": "https://github.com/LoneBoco/rmlui-sublime",
+			"labels": ["language syntax", "rmlui", "rml", "rcss"],
+			"releases": [
+				{
+					"sublime_text": ">=4075",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RoadBookmarks",
+			"details": "https://github.com/stevengpa/RoadBookmarks",
+			"labels": ["bookmark", "navigation"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ROBLOXLua",
+			"details": "https://github.com/MemoryPenguin/RBXLua-SublimeText",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3084",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Robot Framework",
 			"details": "https://github.com/shellderp/sublime-robot-plugin",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -1075,8 +1862,9 @@
 			]
 		},
 		{
-			"name": "Robot Framework Assistant",
+			"name": "RobotFrameworkAssistant",
 			"details": "https://github.com/andriyko/sublime-robot-framework-assistant",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -1099,12 +1887,111 @@
 			]
 		},
 		{
-			"name": "Ros Snippets",
-			"details": "https://github.com/ckrooss/ros_snippets",
-			"labels": ["snippets", "build system", "language syntax"],
+			"name": "RocketNative Snippets",
+			"details": "https://github.com/Rocketseat/rocketnative-sublime-snippets",
 			"releases": [
 				{
-					"sublime_text": ">3000",
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "rockfinder Snippets",
+			"details": "https://github.com/thespacedoctor/rockfinder-Sublime-Snippets",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rocks",
+			"details": "https://github.com/jonesambrosi/rocks",
+			"labels": ["testing", "continuous integration", "python", "auto-testing", "coverage"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rockstar Syntax Highlighter",
+			"details": "https://github.com/brownian-motion/sublime-rockstar-syntax",
+			"labels": ["rockstar", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rohingya Dark color scheme",
+			"details": "https://github.com/rybtech/Rohingya-dark-sublime-text-3-color-scheme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Romanize",
+			"details": "https://github.com/GCTsalamagkakis/Romanize",
+			"labels": ["numbers"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rome Formatter",
+			"labels": ["formatting", "javascript", "typescript"],
+			"details": "https://github.com/marekpiechut/sublime-rome-formatter",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RON",
+			"description": "Rusty Object Notation syntax scheme",
+			"author": "kvark",
+			"details": "https://github.com/ron-rs/sublime-ron",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RoRvsWild Color Schemes",
+			"details": "https://github.com/BaseSecrete/rorvswild-theme-textmate-sublime",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ROS msg syntax highlight",
+			"details": "https://github.com/Binpord/sublime-rosmsg",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
 					"tags": true
 				}
 			]
@@ -1123,11 +2010,35 @@
 		{
 			"name": "Roy",
 			"details": "https://github.com/joneshf/sublime-roy",
-			"previous_names": ["RoyCompile"],
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "RPG Syntax for ILE on IBMi",
+			"details": "https://github.com/NielsLiisberg/RPG-for-SublimeText",
+			"labels": ["language syntax", "rpg", "ile", "rpgle", "as400", "ibmi", "iseries"],
+			"author": "Niels Liisberg",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RPGMaker MV Add-On Snippets",
+			"details": "https://github.com/jomarcenter-mjm/RMMVSublimeSnippet",
+			"labels": ["snippets", "rpgmaker mv", "javascript", "rpg maker", "rpgmaker", "rpg"],
+			"author": "jomarcenter-mjm/MJM Creative Works and Ideas",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -1156,9 +2067,7 @@
 		{
 			"name": "RSBIDE",
 			"details": "https://github.com/mom1/RSBIDE",
-			"readme": "https://raw.githubusercontent.com/mom1/RSBIDE/master/readme.md",
-			"issues": "https://github.com/mom1/RSBIDE/issues",
-			"labels": ["ide", "r-style", "rsl", "rs-balance", "auto-complete", "build system", "language syntax", "snippets", "code navigation"],
+			"labels": ["auto-complete", "build system", "code navigation", "language syntax", "snippets", "ide", "r-style", "rsl", "rs-balance"],
 			"author": "MOM",
 			"releases": [
 				{
@@ -1171,7 +2080,7 @@
 		{
 			"name": "RSense",
 			"details": "https://github.com/rsense/SublimeRsense",
-			"labels": ["ruby", "auto-complete", "intellisense", "completion"],
+			"labels": ["auto-complete", "completions", "ruby"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1181,23 +2090,39 @@
 		},
 		{
 			"name": "RSL",
-			"details": "https://bitbucket.org/vuhonglinh/sublimetext-rsl",
+			"details": "https://github.com/li-vu/st-rsl",
+			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "RSpec",
 			"details": "https://github.com/SublimeText/RSpec",
-			"labels": ["snippets", "build system", "language syntax"],
+			"labels": ["build system", "language syntax", "snippets"],
 			"releases": [
 				{
 					"sublime_text": "<3000",
 					"branch": "st2"
 				},
+				{
+					"sublime_text": "3000 - 3999",
+					"branch": "st3"
+				},
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RSpec Buddy",
+			"details": "https://github.com/glaucocustodio/rspec-buddy-for-sublime-text",
+			"labels": ["language syntax", "snippets"],
+			"releases": [
 				{
 					"sublime_text": ">=3000",
 					"tags": true
@@ -1216,7 +2141,7 @@
 		},
 		{
 			"name": "RspecBuild",
-			"details": "https://github.com/erinata/SublimeRspecBuild",
+			"details": "https://github.com/misotomlam/SublimeRspecBuild",
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -1270,14 +2195,17 @@
 			"releases": [
 				{
 					"sublime_text": ">=3000",
-					"platforms": ["osx", "linux", "windows"],
+					"platforms": "*",
 					"tags": true
 				}
 			]
 		},
 		{
-			"name": "RtagsComplete",
-			"details": "https://github.com/rampage644/sublime-rtags",
+			"name": "RTagsComplete",
+			"details": "https://github.com/tillt/rtagscomplete",
+			"labels": ["auto-complete", "code navigation", "file navigation", "linting", "language syntax", "search"],
+			"readme": "https://raw.githubusercontent.com/tillt/RTagsComplete/master/site/package_readme.md",
+			"donate": "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=AY5UC3W9NDUGL",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -1286,12 +2214,55 @@
 			]
 		},
 		{
-			"name": "RuboCop",
-			"details": "https://github.com/pderichs/sublime_rubocop",
+			"name": "RTL Mirror",
+			"details": "https://github.com/doobleweb/RTL-Mirror",
+			"releases": [
+				{
+					"sublime_text": ">=3080",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RTL Preview",
+			"details": "https://github.com/itszux/RTLPreview",
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RTL To Dialog",
+			"details": "https://github.com/mohammad6006/RTLtoDialog",
+			"releases": [
+				{
+					"sublime_text": ">=3080",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RTLAssistant",
+			"details": "https://github.com/jd1378/sublime_rtl_assistant",
+			"labels": ["text manipulation", "unicode"],
+			"previous_names": ["Bidirectional text support"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RubocopDaemon",
+			"details": "https://github.com/Lichtbit/sublime_rubocop_daemon",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": ["osx", "linux"],
+					"tags": "v"
 				}
 			]
 		},
@@ -1320,7 +2291,7 @@
 		{
 			"name": "Ruby Completions",
 			"details": "https://github.com/tushortz/Ruby-Completions",
-			"labels": ["Completion", "ruby", "completions", "completion"],
+			"labels": ["completions", "ruby"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1362,7 +2333,6 @@
 		{
 			"name": "Ruby Hash Converter",
 			"details": "https://github.com/iltempo/sublime-text-2-hash-syntax",
-			"previous_names": ["Ruby 1.9 Hash Converter"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1394,7 +2364,7 @@
 		{
 			"name": "Ruby on Rails snippets",
 			"details": "https://github.com/tadast/sublime-rails-snippets",
-			"labels": ["snippets"],
+			"labels": ["language syntax", "snippets"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1414,12 +2384,20 @@
 		},
 		{
 			"name": "Ruby Slim",
-			"details": "https://github.com/slim-template/ruby-slim.tmbundle",
-			"previous_names": ["ruby-slim.tmbundle", "ruby-slim"],
+			"details": "https://github.com/SublimeText/Slim",
+			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": "<4107",
+					"tags": "st2-"
+				},
+				{
+					"sublime_text": "4107 - 4130",
+					"tags": "4107-"
+				},
+				{
+					"sublime_text": ">=4131",
+					"tags": "4131-"
 				}
 			]
 		},
@@ -1454,6 +2432,17 @@
 			]
 		},
 		{
+			"name": "Rubyfmt",
+			"labels": ["formatting", "text manipulation"],
+			"details": "https://github.com/toreriklinnerud/sublime-rubyfmt",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/zmbacker/RubyFormat",
 			"releases": [
 				{
@@ -1473,18 +2462,9 @@
 			]
 		},
 		{
-			"name": "RubyMotion Sparrow Framework Autocomplete",
-			"details": "https://github.com/ZaBlanc/RubyMotionSparrowSublimeCompletions",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "RubyMotionBuilder",
 			"details": "https://github.com/RubyMotionJP/SublimeRubyMotionBuilder",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1524,8 +2504,28 @@
 			]
 		},
 		{
+			"name": "RulerColumn",
+			"details": "https://github.com/gerardroche/sublime-ruler-column",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RulerProximityIndicator",
+			"details": "https://github.com/monsieurluge/ruler_proximity_indicator",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Run",
-			"details": "https://github.com/TechMantra/Run",
+			"details": "https://github.com/glorieux/Run",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -1555,6 +2555,17 @@
 			]
 		},
 		{
+			"name": "Run Task",
+			"details": "https://github.com/mgutski/sublime-run-task",
+			"labels": ["tasks", "task runner", "shell"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/qfel/RunCommand",
 			"releases": [
 				{
@@ -1574,18 +2585,19 @@
 			]
 		},
 		{
-			"name": "Rust",
-			"details": "https://github.com/rust-lang/sublime-rust",
+			"name": "Rust Enhanced",
+			"details": "https://github.com/rust-lang/rust-enhanced",
+			"labels": ["language syntax", "rust"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">=3000",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Rust Share",
-			"details": "https://github.com/GravityScore/Rust-Share",
+			"details": "https://github.com/benanders/Rust-Share",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1599,6 +2611,61 @@
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RustAutoImport",
+			"details": "https://github.com/trishume/SublimeRustAutoImport",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RustCookbookSnippets",
+			"author": "Orhan Balcı",
+			"details": "https://github.com/orhanbalci/rust-cookbook-snippets",
+			"labels": ["snippets", "rust"],
+			"releases": [
+				{
+					"sublime_text": ">=3124",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RustFmt",
+			"author": "Nelo Mitranim",
+			"details": "https://github.com/Mitranim/sublime-rust-fmt",
+			"labels": ["formatting", "rust"],
+			"releases": [
+				{
+					"sublime_text": ">=3124",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "RustFormat",
+			"details": "https://github.com/Rypac/sublime-rust-format",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Rux",
+			"details": "https://github.com/rux-lang/SublimeText",
+			"labels": ["language syntax", "rux"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]

@@ -2,16 +2,6 @@
 	"schema_version": "3.0.0",
 	"packages": [
 		{
-			"name": "Hacker News",
-			"details": "https://github.com/timdavies/HackerNews-SublimeTextPlugin",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "Hacker News Reader",
 			"details": "https://github.com/Dimillian/Sublime-Hacker-News-Reader",
 			"releases": [
@@ -28,14 +18,14 @@
 			"releases": [
 				{
 					"sublime_text": "<3000",
-					"platforms":["linux"],
-					"tags":true
+					"platforms": ["linux"],
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "HackerRankHelper",
-			"details": "https://github.com/dineshkumar-cse/SublimePluginHackerRank",
+			"details": "https://github.com/devdinu/SublimePluginHackerRank",
 			"author": "Dinesh Kumar",
 			"description": "Plugin To Compile, Check Status of Sample Test Case, and Submit Code to the HackerRank Server",
 			"releases": [
@@ -56,9 +46,66 @@
 			]
 		},
 		{
+			"name": "Hacklang",
+			"details": "https://github.com/albertxing/sublime-hacklang",
+			"labels": ["language syntax", "language", "hacklang"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Hacklang Typechecker and Autocompletion",
 			"details": "https://github.com/SiebelsTim/hack-sublime",
-			"labels": ["language syntax", "linting", "auto-complete", "language", "hacklang"],
+			"labels": ["auto-complete", "language syntax", "linting", "hacklang"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hacknet Snippet Tools",
+			"details": "https://github.com/CNIAngel/Hacknet-Snippet-Tools",
+			"labels": ["auto-complete", "hacknet", "hacknet extensions"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HACS Syntax",
+			"details": "https://github.com/tbpalsulich/hacs_sublime_text_theme",
+			"labels": ["auto-complete", "compiler", "language syntax", "linting", "hacs"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hadar Theme",
+			"author": "Cristian Vásquez",
+			"details": "https://github.com/cristianvasquezc/hadar-sublime-text",
+			"labels": ["theme", "color scheme", "dark"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Halcyon Theme",
+			"author": "Brittany Chiang",
+			"details": "https://github.com/bchiang7/Halcyon",
+			"labels": ["theme", "color scheme", "ayu mirage", "halcyon"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -69,6 +116,7 @@
 		{
 			"name": "Haml",
 			"details": "https://github.com/phuibonhoa/handcrafted-haml-textmate-bundle",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -91,6 +139,7 @@
 		{
 			"name": "Hamlpy",
 			"details": "https://github.com/Nivl/sublime-hamlpy",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -121,6 +170,17 @@
 			]
 		},
 		{
+			"name": "Hammock Color Scheme",
+			"details": "https://github.com/AlanLynn/hammock-sublime-textmate",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Handlebars",
 			"details": "https://github.com/daaain/Handlebars",
 			"labels": ["language syntax", "snippets", "templating"],
@@ -128,6 +188,29 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "HandyLLM",
+			"details": "https://github.com/atomiechen/Sublime-HandyLLM",
+			"author": "Atomie CHEN",
+			"labels": ["build system", "language syntax", "snippets"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hansl-Gretl-Language",
+			"details": "https://github.com/atecon/Hansl-Gretl-Language",
+			"labels": ["completions", "language syntax", "snippets"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
 				}
 			]
 		},
@@ -144,7 +227,6 @@
 		},
 		{
 			"name": "haoide",
-			"previous_names": ["Salesforce IDE"],
 			"details": "https://github.com/xjsender/haoide",
 			"releases": [
 				{
@@ -159,6 +241,28 @@
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Haproxy",
+			"details": "https://github.com/ramonfritsch/sublime-haproxy",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hare",
+			"details": "https://github.com/artursartamonovs/hare-highlight",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
 					"tags": true
 				}
 			]
@@ -196,8 +300,20 @@
 			]
 		},
 		{
+			"name": "Harpoon",
+			"details": "https://github.com/huyhoang8398/Harpoon",
+			"labels": ["file navigation", "utilities"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Harvey",
 			"details": "https://github.com/rayje/harvey-sublime",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -227,32 +343,35 @@
 			]
 		},
 		{
-			"details": "https://bitbucket.org/dotCypress/haskellbuddy",
+			"name": "Haskell HSX",
+			"details": "https://github.com/digitallyinduced/sublime-text-hsx",
+			"labels": ["language syntax", "haskell", "hsx", "ihp"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "default"
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Haskell NSIS",
+			"details": "https://github.com/idleberg/sublime-haskell-nsis",
+			"labels": ["auto-complete", "snippets", "nsis"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Haxe",
 			"details": "https://github.com/clemos/haxe-sublime-bundle",
-			"previous_names": ["HaXe"],
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
-				}
-			]
-		},
-		{
-			"name": "haxelang",
-			"details": "https://github.com/ix/sublime-haxelang",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
 				}
 			]
 		},
@@ -267,11 +386,34 @@
 			]
 		},
 		{
-			"name": "HDLProject",
-			"details": "https://bitbucket.org/bootsiaz/sublime-hdlproject",
+			"name": "HBH-Translator",
+			"details": "https://github.com/hbh112233abc/HBH-Translator",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HDL Syntax Highlighting",
+			"details": "https://github.com/shreyasminocha/Sublime-HDL",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HDL_Automation",
+			"details": "https://github.com/ToTamire/HDL_Automation",
+			"labels": ["formatting", "text manipulation"],
+			"releases": [
+				{
+					"platforms": ["windows", "linux"],
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]
@@ -297,31 +439,47 @@
 			]
 		},
 		{
-			"details": "https://github.com/damien-biasotto/Help",
+			"name": "Helium",
+			"details": "https://github.com/SublimeText/Helium",
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": ">=3000",
+					"tags": true
 				}
 			]
 		},
 		{
-			"name": "Hex to HSL Color Converter",
-			"details": "https://github.com/atadams/Hex-to-HSL-Color",
+			"name": "Heritage Themes",
+			"author": "Andrzej Piontek",
+			"details": "https://github.com/heritage-themes/heritage-themes-sublime",
+			"labels": ["theme", "color scheme", "dark", "light"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Heta",
+			"details": "https://github.com/hetalang/heta-highlight-sublime",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
 		{
-			"name": "Hex to RGB Converter",
-			"details": "https://github.com/vitorleal/Hex-to-RGB",
+			"name": "Hex to Int Preview",
+			"details": "https://github.com/unknownuser88/hex2int",
+			"author": "David Bekoyan",
+			"labels": ["hexadecimal"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -337,27 +495,22 @@
 			]
 		},
 		{
-			"details": "https://github.com/aroscoe/Hex-to-RGBA",
+			"name": "Hexa",
+			"details": "https://github.com/hexalang/hexa-sublime-bundle",
+			"labels": ["language syntax"],
+			"author": "PeyTy",
+			"description": "Syntax highlighting for Hexa",
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
-			"details": "https://bitbucket.org/asmodai/hexcode",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "default"
+					"sublime_text": ">=3092",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "hextoASCII",
 			"details": "https://github.com/ALLZ/hextoASCII",
-			"labels": ["text manipulation", "hexadecimal", "ASCII", "converter"],
+			"labels": ["text manipulation", "hexadecimal", "ascii", "converter"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -367,23 +520,26 @@
 		},
 		{
 			"details": "https://github.com/facelessuser/HexViewer",
+			"labels": ["language syntax", "binary"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"tags": "st2-"
+					"sublime_text": "3000 - 4200",
+					"tags": "st3-"
 				},
 				{
-					"sublime_text": ">=3000",
-					"tags": "st3-"
+					"sublime_text": ">=4201",
+					"tags": "st4-"
 				}
 			]
 		},
 		{
-			"details": "https://bitbucket.org/thejeshgn/hg4subl",
+			"name": "HgCommitMsg",
+			"details": "https://github.com/tylorr/HgCommitMsg",
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "default"
+					"sublime_text": "*",
+					"platforms": ["osx", "linux"],
+					"tags": true
 				}
 			]
 		},
@@ -414,6 +570,16 @@
 				{
 					"sublime_text": "<3000",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "High-Sienna",
+			"details": "https://github.com/davidbwaters/High-Sienna",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -453,6 +619,38 @@
 			]
 		},
 		{
+			"name": "Highlight Duplicates",
+			"details": "https://github.com/LordBrom/HighlightDuplicates",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Highlight Token",
+			"details": "https://github.com/cepthomas/SbotHighlight",
+			"labels": ["highlight"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"platforms": ["windows", "linux"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Highlight Trailing Whitespace",
+			"details": "https://github.com/p3lim/sublime-highlight-trailing-whitespace",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Highlight Whitespaces",
 			"details": "https://github.com/disq/HighlightWhitespaces",
 			"labels": ["formatting", "language syntax", "linting"],
@@ -464,19 +662,9 @@
 			]
 		},
 		{
-			"details": "https://github.com/qur2/HighlightDuplicates",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "Highlighter",
 			"details": "https://github.com/bluegray/Highlighter",
 			"labels": ["formatting"],
-			"previous_names": ["Highlight-Mixed-Whitespace"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -494,6 +682,38 @@
 			]
 		},
 		{
+			"name": "Highlime",
+			"details": "https://github.com/alex-pobeditel-2004/highlime",
+			"labels": ["color scheme", "experimental"],
+			"releases": [
+				{
+					"sublime_text": ">=3149",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hippie Autocomplete",
+			"details": "https://github.com/Suor/sublime-hippie-autocomplete",
+			"labels": ["auto-complete"],
+			"releases": [
+				{
+					"sublime_text": ">4050",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hipster",
+			"details": "https://github.com/bjarneo/hipster",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Hipster Ipsum",
 			"details": "https://github.com/phyllisstein/HipsterIpsum",
 			"releases": [
@@ -504,11 +724,23 @@
 			]
 		},
 		{
-			"name": "HIVE Log File",
-			"details": "https://github.com/digitalinblue/SublimeHIVELogHighlighter",
+			"name": "HISE Script",
+			"details": "https://github.com/Levitanus/HISEScript-Sublime",
+			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "*",
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hivacruz Theme",
+			"details": "https://github.com/kinoute/hivacruz-sublime-theme",
+			"labels": ["color scheme", "theme", "hivacruz", "dark"],
+			"releases": [
+				{
+					"sublime_text": ">=3211",
 					"tags": true
 				}
 			]
@@ -537,11 +769,16 @@
 		},
 		{
 			"name": "Hjson",
-			"details": "https://github.com/laktak/sublime-hjson",
+			"details": "https://github.com/hjson/sublime-hjson",
+			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": "<3000",
+					"tags": "sl2-"
+				},
+				{
+					"sublime_text": ">=3000",
+					"tags": "sl3-"
 				}
 			]
 		},
@@ -557,17 +794,30 @@
 			]
 		},
 		{
-			"details": "https://github.com/wpp1983/hlsl",
+			"name": "HLSL Syntax",
+			"details": "https://github.com/MattSutherlin/HLSL_ST3",
+			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">=3092",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "HMMM",
 			"details": "https://github.com/shickey/HMMM",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HMpTy Snippets",
+			"details": "https://github.com/thespacedoctor/HMpTy-Sublime-Snippets",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -578,6 +828,18 @@
 		{
 			"name": "HOCON Syntax Highlighting",
 			"details": "https://github.com/NeQuissimus/Sublime-Hocon",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hog",
+			"details": "https://github.com/Hog-CERN/HogSublime",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -607,6 +869,17 @@
 			]
 		},
 		{
+			"name": "Homebrew Build System",
+			"details": "https://github.com/idleberg/sublime-homebrew-build",
+			"labels": ["build system"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/samueljohn/Homebrew-formula-syntax",
 			"labels": ["language syntax"],
 			"releases": [
@@ -619,7 +892,7 @@
 		{
 			"name": "HoogleSearch",
 			"details": "https://github.com/s4wny/HoogleSearch",
-			"author": "Sawny",
+			"author": "Penny Chase",
 			"labels": ["haskell", "hoogle"],
 			"releases": [
 				{
@@ -664,7 +937,7 @@
 			"name": "Hope",
 			"details": "https://github.com/Kikobeats/Hope-Snippets",
 			"author": "Kiko Beats",
-			"labels": ["coffeescript", "nodejs", "promises", "snippets", "pattern"],
+			"labels": ["snippets", "coffeescript", "nodejs", "promises", "pattern"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -684,8 +957,19 @@
 			]
 		},
 		{
+			"name": "Horizon Color Scheme",
+			"details": "https://github.com/Briles/horizon-sublime",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3170",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Horizontal Scroll",
-			"details": "https://github.com/TheOnlyRew/sublime-horizontal-scroll",
+			"details": "https://github.com/pyrrho/sublime-horizontal-scroll",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -696,8 +980,19 @@
 		{
 			"name": "Hosts",
 			"details": "https://github.com/tijn/hosts.tmLanguage",
-			"labels": ["language syntax"],
-			"previous_names": ["hosts"],
+			"labels": ["language syntax", "hosts", "hostsfile"],
+			"author": ["tijn", "michaelblyons"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HostsEdit",
+			"details": "https://github.com/martinssipenko/SublimeHostsEdit",
+			"labels": ["language syntax", "hosts", "hostsfile"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -706,11 +1001,12 @@
 			]
 		},
 		{
-			"name": "HostsEdit",
-			"details": "https://github.com/martinssipenko/SublimeHostsEdit",
+			"name": "HostSettings",
+			"details": "https://github.com/Taffer/HostSettings",
+			"labels": ["utilities"],
 			"releases": [
 				{
-					"sublime_text": "*",
+					"sublime_text": ">=4050",
 					"tags": true
 				}
 			]
@@ -726,11 +1022,41 @@
 			]
 		},
 		{
+			"name": "Hotspots",
+			"details": "https://github.com/x0th/hotspots",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Hound Search",
 			"details": "https://github.com/bgreenlee/SublimeHound",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hover Locales",
+			"details": "https://github.com/alvesjtiago/hover-locales",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HoverDocs",
+			"details": "https://github.com/gladclef/HoverDocs",
+			"releases": [
+				{
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]
@@ -746,18 +1072,30 @@
 			]
 		},
 		{
-			"name": "howdoi",
-			"details": "https://github.com/surjikal/sublime-howdoi",
+			"name": "How2",
+			"details": "https://github.com/0nkery/how2-sublime",
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HScript",
+			"details": "https://github.com/teared/HScript",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3126",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "HSP",
 			"details": "https://github.com/potato4d/sublime-HSP",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -766,18 +1104,47 @@
 			]
 		},
 		{
-			"name": "HTML Boilerplate",
-			"details": "https://github.com/sloria/sublime-html5-boilerplate",
+			"name": "HTML (C#)",
+			"details": "https://github.com/michaelblyons/SublimeSyntax-HTML-CSharp",
+			"labels": ["language syntax", "completions", "snippets", ".net", "c#", "cshtml", "webforms", "razor"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": "3000 - 3152",
+					"tags": "version/st3000/"
+				},
+				{
+					"sublime_text": "3153 - 4133",
+					"tags": "version/st3153/"
+				},
+				{
+					"sublime_text": "4134 - 4148",
+					"tags": "version/st4134/"
+				},
+				{
+					"sublime_text": "4149 - 4156",
+					"tags": "version/st4149/"
+				},
+				{
+					"sublime_text": "4157 - 4200",
+					"tags": "version/st4157/"
+				},
+				{
+					"sublime_text": "4201 - 4203",
+					"tags": "version/st4201/"
+				},
+				{
+					"sublime_text": "4204 - 4207",
+					"tags": "version/st4204/"
+				},
+				{
+					"sublime_text": ">=4208",
+					"tags": "version/st4208/"
 				}
 			]
 		},
 		{
-			"name": "HTML Compressor",
-			"details": "https://github.com/darkdelphin/Html-compressor",
+			"name": "HTML Boilerplate",
+			"details": "https://github.com/sloria/sublime-html5-boilerplate",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -809,6 +1176,17 @@
 		{
 			"name": "HTML Extended",
 			"details": "https://github.com/orizens/html-extended",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HTML Head Snippets",
+			"details": "https://github.com/marcobiedermann/sublime-head-snippets",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -829,6 +1207,7 @@
 		{
 			"name": "HTML Mustache",
 			"details": "https://github.com/adamchainz/SublimeHTMLMustache",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -869,6 +1248,38 @@
 			]
 		},
 		{
+			"name": "HTML String to Js Multiline",
+			"details": "https://github.com/braianj/sublime-jsstringtomultiline",
+			"labels": ["formatting", "javascript", "html"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HTML Syntax in Script",
+			"details": "https://github.com/cmcleese/sublime-html-script-all",
+			"labels": ["language syntax", "html", "script"],
+			"releases": [
+				{
+					"sublime_text": ">=3170",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HTML To Scss",
+			"details": "https://bitbucket.org/hxss/html2scss",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "HTML Typographer",
 			"details": "https://github.com/einomi/sublime-text-typographer",
 			"releases": [
@@ -885,6 +1296,7 @@
 		{
 			"name": "HTML Underscore Syntax",
 			"details": "https://github.com/johnrork/ST3-HTML-Underscore-Syntax",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -922,7 +1334,7 @@
 		},
 		{
 			"name": "HTML2Haml",
-			"details": "https://github.com/pavelpachkovskij/sublime-html-to-haml",
+			"details": "https://github.com/pachkovsky/sublime-html-to-haml",
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -1028,6 +1440,17 @@
 			]
 		},
 		{
+			"name": "HTTP Headers Reindent",
+			"details": "https://github.com/T0nyX1ang/HttpHeadersReindent",
+			"author": "Tony Xiang",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Http Requester",
 			"details": "https://github.com/braindamageinc/SublimeHttpRequester",
 			"releases": [
@@ -1053,23 +1476,23 @@
 			]
 		},
 		{
-			"name": "HTTP Spec Syntax",
-			"details": "https://github.com/httpspec/sublime-highlighting",
-			"labels": ["syntax", "http", "spec"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "HttpStatusCode",
 			"details": "https://github.com/jugyo/SublimeHttpStatusCode",
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "HttpUnit",
+			"details": "https://github.com/gaohuia/HttpUnit",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
 				}
 			]
 		},
@@ -1084,11 +1507,32 @@
 			]
 		},
 		{
-			"name": "Hugofy",
-			"details": "https://github.com/akmittal/Hugofy",
+			"name": "Hugo Snippets",
+			"details": "https://github.com/regisphilibert/Sublime-Hugo-Snippets",
 			"releases": [
 				{
 					"sublime_text": ">3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hugofy",
+			"details": "https://github.com/akmittal/Hugofy-sublime",
+			"releases": [
+				{
+					"sublime_text": ">3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Humalis",
+			"details": "https://github.com/emch04/humalis-sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]
@@ -1096,7 +1540,7 @@
 		{
 			"name": "Hungry Backspace",
 			"details": "https://github.com/xdrop/Hungry-Backspace",
-			"labels" : ["hungry","backspace","indentation","spacing","delete","line"],
+			"labels": ["hungry", "backspace", "indentation", "spacing", "delete", "line"],
 			"releases": [
 				{
 					"sublime_text": ">3000",
@@ -1105,12 +1549,12 @@
 			]
 		},
 		{
-			"name": "Hybris Impex Syntax",
-			"details": "https://github.com/Blumed/Impex_Highlighting",
-			"labels": ["syntax", "hybris", "impex"],
+			"name": "Hybris Impex",
+			"details": "https://github.com/vladkanash/sublime-impex",
+			"labels": ["language syntax", "hybris", "impex", "sap"],
 			"releases": [
 				{
-					"sublime_text": "*",
+					"sublime_text": ">=3084",
 					"tags": true
 				}
 			]
@@ -1118,6 +1562,7 @@
 		{
 			"name": "Hyle",
 			"details": "https://github.com/Hyle-Script/Hyle-Sublime-Plugin",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1136,9 +1581,53 @@
 			]
 		},
 		{
+			"name": "Hypeon Color Scheme",
+			"details": "https://github.com/apehex/sublime-hypeon-scheme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "HyperClick",
+			"details": "https://github.com/aziz/SublimeHyperClick",
+			"labels": ["file navigation", "code navigation", "file open"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hyperflask",
+			"details": "https://github.com/SublimeText/Hyperflask",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4152",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Hyperion for gettext",
 			"details": "https://github.com/thie1210/hyperion",
-			"previous_names": ["Hyperion"],
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hyperledger Composer",
+			"details": "https://github.com/chevdor/HyperledgerComposerSublimeText",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1149,6 +1638,7 @@
 		{
 			"name": "Hyperloop EJS",
 			"details": "https://github.com/yuchi/hyperloop-ejs",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1157,8 +1647,19 @@
 			]
 		},
 		{
+			"name": "Hyperscript",
+			"details": "https://github.com/gnat/hyperscript-sublime",
+			"labels": ["language syntax", "html", "script", "htmx", "javascript"],
+			"releases": [
+				{
+					"sublime_text": ">=4121",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Hypertext Typographer",
-			"details": "https://github.com/grapegravity/HypertextTypographer",
+			"details": "https://github.com/ticky/HypertextTypographer",
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -1172,6 +1673,17 @@
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Hyprlang",
+			"details": "https://github.com/0x000C0A71/hyprlang-sublime-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
 					"tags": true
 				}
 			]

@@ -2,9 +2,9 @@
 	"schema_version": "3.0.0",
 	"packages": [
 		{
-			"name": "Baan",
-			"details": "https://github.com/masal/SublimeBaan",
-			"labels": ["language syntax", "formatting", "snippets"],
+			"name": "B Syntax Highlighting",
+			"details": "https://github.com/baleyko/sublime-b-syntax-highlighting",
+			"labels": ["language syntax", "snippets"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -13,13 +13,27 @@
 			]
 		},
 		{
+			"name": "B2Jam",
+			"details": "https://github.com/mccann/Sublime-B2-Jam-Syntax",
+			"labels": ["language syntax", "snippets"],
+			"releases": [
+				{
+					"sublime_text": ">4152",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Babel",
-			"previous_names": ["6to5"],
 			"details": "https://github.com/babel/babel-sublime",
 			"labels": ["language syntax", "javascript"],
 			"releases": [
 				{
-					"sublime_text": ">=3000",
+					"sublime_text": "<4000",
+					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]
@@ -46,8 +60,8 @@
 			]
 		},
 		{
-			"name": "Backbone Baguette",
-			"details": "https://github.com/spacenick/SublimeText2-BackboneBaguette-package",
+			"name": "Backbone",
+			"details": "https://github.com/tomasztunik/Sublime-Text-2-Backbone.js-package",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -56,8 +70,8 @@
 			]
 		},
 		{
-			"name": "Backbone.js",
-			"details": "https://github.com/tomasztunik/Sublime-Text-2-Backbone.js-package",
+			"name": "Backbone Baguette",
+			"details": "https://github.com/spacenick/SublimeText2-BackboneBaguette-package",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -76,10 +90,19 @@
 			]
 		},
 		{
+			"name": "BackgroundColorEdit",
+			"details": "https://github.com/gsboylan/Sublime-BackgroundColorEdit",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Badges",
 			"details": "https://github.com/idleberg/sublime-badges",
 			"labels": ["snippets", "badges", "markdown", "restructuredtext", "textile"],
-			"previous_names": ["Shields.io Badges"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -98,12 +121,46 @@
 			]
 		},
 		{
+			"name": "Ballerina",
+			"details": "https://github.com/nipunsampath/ballerina-syntax-for-sublime-text-3",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Bang Search",
 			"details": "https://github.com/bsoun/bang-search",
 			"labels": ["search"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Baobab React ES6 Snippets",
+			"details": "https://github.com/luccitan/sublime-baobab-react-es6",
+			"labels": ["snippets", "jsx", "es6", "react", "baobab", "root", "branch"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BAROC syntax highlighting",
+			"details": "https://github.com/Bushikot/baroc-sublime-syntax",
+			"author": "Denis Koshechkin",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
 					"tags": true
 				}
 			]
@@ -119,12 +176,13 @@
 			]
 		},
 		{
-			"name": "Base Encoder",
-			"details": "https://github.com/euphwes/base-encoder",
+			"name": "Base Snippets",
+			"details": "https://github.com/base/sublime-text-base-snippets",
+			"labels": ["snippets", "javascript", "base", "node", "node-base"],
 			"releases": [
 				{
-					"sublime_text": ">=3000",
-					"branch": "master"
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -140,12 +198,34 @@
 			]
 		},
 		{
+			"name": "Base16 Eighties Dark Color Scheme",
+			"details": "https://github.com/pgaspar/base16-eighties-dark",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Base64 Fold",
 			"details": "https://github.com/DaQuirm/base64-fold",
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Base64AutoCharset",
+			"details": "https://github.com/emotion/base64-decode-autocharset",
+			"labels": ["utilities", "base64", "encoding", "charset", "gb18030", "decode", "cjk"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
 				}
 			]
 		},
@@ -161,11 +241,63 @@
 			]
 		},
 		{
-			"name": "Bats (Bash Automated Testing System)",
-			"details": "https://github.com/jverdeyen/sublime-bats",
+			"name": "Bash Completions",
+			"details": "https://github.com/SublimeText/BashCompletions",
+			"labels": ["auto-complete"],
 			"releases": [
 				{
-					"sublime_text": "*",
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bats",
+			"details": "https://github.com/SublimeText/bash-automated-testing-system",
+			"labels": ["language syntax", "snippets", "bash"],
+			"previous_names": ["Bats (Bash Automated Testing System)"],
+			"releases": [
+				{
+					"sublime_text": "<4000",
+					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BazelSyntax",
+			"details": "https://github.com/niosus/BazelSyntax",
+			"donate": "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2QLY7J4Q944HS",
+			"labels": ["language syntax", "snippets", "bazel"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BBC BASIC Syntax",
+			"details": "https://github.com/gerph/sublimetext-bbcbasic-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BBCode (NGA)",
+			"details": "https://github.com/stone5265/Sublime-BBCode-NGA",
+			"labels": ["language syntax", "snippets"],
+			"author": ["stone5265"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
 					"tags": true
 				}
 			]
@@ -174,7 +306,6 @@
 			"name": "BBCode Syntax",
 			"details": "https://github.com/chipotle/BBCode",
 			"labels": ["language syntax"],
-			"previous_names": ["BBCode"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -194,7 +325,19 @@
 		},
 		{
 			"name": "Beancount",
-			"details": "https://github.com/draug3n/sublime-beancount",
+			"details": "https://github.com/norseghost/sublime-beancount",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BeancountAutocomplete",
+			"details": "https://github.com/rhydlewis/BeancountAutocomplete",
+			"labels": ["autocomplete", "beancount", "finance"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -208,6 +351,29 @@
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bear App",
+			"details": "https://github.com/malexer/SublimeBear",
+			"labels": ["bear", "bear app", "bear-writer", "note", "notes"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": ["osx"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Beau",
+			"details": "https://github.com/Seich/sublime-beau",
+			"labels": ["http", "rest client"],
+			"releases": [
+				{
+					"sublime_text": ">=3143",
 					"tags": true
 				}
 			]
@@ -254,6 +420,7 @@
 		{
 			"name": "Befunge-93",
 			"details": "https://github.com/johanasplund/sublime-befunge",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -328,7 +495,7 @@
 		{
 			"name": "Behave Toolkit",
 			"details": "https://github.com/mixxorz/BehaveToolkit",
-			"labels": ["code navigation", "linting", "snippets", "testing", "bdd", "behave"],
+			"labels": ["language syntax", "code navigation", "linting", "snippets", "testing", "bdd", "behave"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -370,6 +537,28 @@
 			]
 		},
 		{
+			"name": "Bend",
+			"details": "https://github.com/RohanVashisht1234/bend-syntax-highlighter-sublime-text",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Berry Color Scheme",
+			"details": "https://github.com/patoui/berry",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "BetaCode",
 			"details": "https://github.com/kugland/Sublime-BetaCode",
 			"releases": [
@@ -393,7 +582,7 @@
 		},
 		{
 			"name": "Better Build System",
-			"details": "https://bitbucket.org/ArtDesire/better-build-system",
+			"details": "https://bitbucket.org/iamart/better-build-system",
 			"labels": ["build system"],
 			"releases": [
 				{
@@ -414,25 +603,9 @@
 			]
 		},
 		{
-			"name": "Better CoffeeScript",
-			"details": "https://github.com/aponxi/sublime-better-coffeescript",
-			"labels": ["language syntax", "snippets", "linting", "watch", "coffeescript"],
-			"releases": [
-				{
-					"sublime_text": ">=3000",
-					"branch": "master"
-				},
-				{
-					"sublime_text": "<3000",
-					"branch": "st2"
-				}
-			]
-		},
-		{
 			"name": "Better Completion",
-			"details": "https://github.com/Pleasurazy/Sublime-Better-Completion",
+			"details": "https://github.com/hilezi/Sublime-Better-Completion",
 			"labels": ["auto-complete"],
-			"previous_names": ["JavaScript and jQuery API Completions"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -443,10 +616,34 @@
 		{
 			"name": "Better JavaScript",
 			"details": "https://github.com/int3h/sublime-better-javascript",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Better Less",
+			"details": "https://github.com/radium-v/better-less",
+			"labels": ["less", "language syntax", "css"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Better OCaml",
+			"details": "https://github.com/whitequark/sublime-better-ocaml",
+			"description": "An improved version of default OCaml package",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"branch": "master"
 				}
 			]
 		},
@@ -457,7 +654,7 @@
 			"releases": [
 				{
 					"sublime_text": ">=3000",
-					"branch": "master"
+					"branch": "main"
 				}
 			]
 		},
@@ -468,6 +665,70 @@
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BetterFindNext",
+			"details": "https://github.com/notbaab/BetterFindNext",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BetterGoToFile",
+			"details": "https://github.com/Suor/GoToFile",
+			"labels": ["file open", "code navigation"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BetterSave",
+			"details": "https://github.com/adrian-tut/BetterSave",
+			"labels": ["save", "close"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BetterSnippetManager",
+			"details": "https://github.com/math2001/BetterSnippetManager",
+			"labels": ["snippets", "utilities", "file open", "code navigation", "file creation"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BetterSwitchHeaderImplementation",
+			"details": "https://github.com/rwols/BetterSwitchHeaderImplementation",
+			"labels": ["utilities", "file open", "code navigation", "c", "c++", "objective-c", "objective-c++"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BetterTabCycling",
+			"details": "https://github.com/ahuff44/sublime-better-tab-cycling",
+			"releases": [
+				{
+					"sublime_text": "*",
 					"tags": true
 				}
 			]
@@ -507,21 +768,65 @@
 			]
 		},
 		{
-			"name": "Bidirectional text support",
-			"details": "https://github.com/praveenvijayan/Sublime-Text-2-BIDI",
+			"name": "Bible Tools",
+			"details": "https://github.com/perffection/BibleToolsAleluya",
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Biblia",
+			"details": "https://github.com/Casara/biblia-sublime",
+			"labels": ["bible", "text manipulation", "markdown", "typst"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bibtex Bibliography Sort",
+			"details": "https://github.com/wolfposd/Sublime-Bibtex-Sort",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bicep",
+			"details": "https://github.com/rwols/sublime-bicep",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Bigine",
 			"details": "https://github.com/dahaode/st3-bigine",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Biml",
+			"details": "https://github.com/sorrell/subiml",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
 					"tags": true
 				}
 			]
@@ -540,6 +845,7 @@
 		{
 			"name": "Bind Zone files",
 			"details": "https://github.com/sixty4k/st2-zonefile",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -558,6 +864,17 @@
 			]
 		},
 		{
+			"name": "BinViewer",
+			"details": "https://github.com/AetelFinch/BinViewer",
+			"labels": ["binary notation", "bin"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "BioPythonUtils",
 			"details": "https://github.com/bosborne/BioPythonUtils",
 			"releases": [
@@ -568,12 +885,48 @@
 			]
 		},
 		{
+			"name": "bioSyntax",
+			"details": "https://github.com/bioSyntax/bioSyntax-sublime",
+			"homepage": "https://bioSyntax.org",
+			"labels": ["science", "bioinformatics", "biology", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Bison",
-			"details": "https://bitbucket.org/artyom_smirnov/sublime-text-bison-highlighter",
+			"details": "https://codeberg.org/ISSOtm/sublime-Bison",
+			"labels": ["bison", "language syntax", "yacc"],
+			"releases": [
+				{
+					"sublime_text": ">=3084",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BitBake",
+			"previous_names": ["BitBake Syntax"],
+			"details": "https://github.com/SublimeText/BitBake",
 			"labels": ["language syntax"],
 			"releases": [
 				{
+					"sublime_text": ">=3176",
+					"tags": "3176-"
+				}
+			]
+		},
+		{
+			"name": "Bitbucket",
+			"details": "https://github.com/dtao/SublimeBucket",
+			"labels": ["bitbucket", "git", "mercurial"],
+			"releases": [
+				{
 					"sublime_text": "*",
+					"platforms": ["*"],
 					"tags": true
 				}
 			]
@@ -617,6 +970,28 @@
 			]
 		},
 		{
+			"name": "BlackBird-ColorScheme",
+			"details": "https://github.com/jonatasnardi/BlackBird-ColorScheme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BlackboardForever Color Scheme",
+			"details": "https://github.com/danwolff/BlackboardForever",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "BlackRain",
 			"details": "https://github.com/ginfuru/Sublime-BlackRain",
 			"labels": ["color scheme"],
@@ -639,12 +1014,21 @@
 			]
 		},
 		{
-			"name": "Blade Spacer",
-			"details": "https://github.com/austenc/blade-spacer",
+			"details": "https://github.com/RushabhJoshi/BladeFormatter",
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Blame Explorer",
+			"details": "https://github.com/gatopeich/sublame",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
 				}
 			]
 		},
@@ -655,6 +1039,18 @@
 				{
 					"sublime_text": ">=3000",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Blast Dark",
+			"details": "https://github.com/isferhossain/blast-dark",
+			"author": ["isferhossain", "HitBlast"],
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -679,11 +1075,45 @@
 			]
 		},
 		{
-			"name": "BlitzMax",
-			"details": "https://bitbucket.org/muttley/sublimetext.blitzmax",
+			"name": "blif_sis",
+			"details": "https://github.com/mario33881/sublime-blif_sis",
+			"labels": ["auto-complete", "language syntax", "snippets"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BlinkScript",
+			"details": "https://github.com/diegoinacio/blinkScript-sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BlitzMax",
+			"details": "https://github.com/Muttley/sublimetext-blitzmax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BlitzSearch",
+			"details": "https://github.com/Natestah/BlitzSt",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"platforms": ["windows"],
 					"tags": true
 				}
 			]
@@ -730,6 +1160,17 @@
 			]
 		},
 		{
+			"name": "Blossom Theme",
+			"details": "https://github.com/BlossomTheme/Sublime-Text",
+			"labels": ["color scheme", "theme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Blue Zen Color Scheme",
 			"details": "https://github.com/diegocastro/blue-zen-color-scheme",
 			"labels": ["color scheme"],
@@ -741,8 +1182,19 @@
 			]
 		},
 		{
+			"name": "Blueprint for GTK",
+			"details": "https://github.com/nbenitez/blueprint-gtk",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3084",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Blusted Scheme",
-			"details": "https://github.com/Mendor/sublime-blusted/tree/publish",
+			"details": "https://github.com/archydragon/sublime-blusted/tree/publish",
 			"labels": ["color scheme"],
 			"releases": [
 				{
@@ -764,13 +1216,12 @@
 			]
 		},
 		{
-			"name": "Boo",
-			"details": "https://github.com/Shammah/boo-sublime",
-			"labels": ["language syntax"],
+			"name": "Bonsucesso",
+			"details": "https://github.com/sergiopvilar/bonsucesso",
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
@@ -786,10 +1237,33 @@
 			]
 		},
 		{
+			"name": "BookLeaf",
+			"details": "https://github.com/JoeFerrucci/BookLeaf-SublimeText",
+			"labels": ["scratch", "notes", "snippets"],
+			"releases": [
+				{
+					"sublime_text": ">=4074",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bootstrap 3 Autocomplete",
+			"details": "https://github.com/webchun/bootstrap-3-sublime-autocomplete",
+			"author": "Webchun",
+			"labels": ["auto-complete", "bootstrap"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Bootstrap 3 Jade Snippets",
 			"details": "https://github.com/rs459/bootstrap3-jade-sublime-plugin",
 			"author": "Fabrice Piedanna",
-			"labels": ["snippets", "auto-complete"],
+			"labels": ["auto-complete", "snippets", "bootstrap"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -800,7 +1274,19 @@
 		{
 			"name": "Bootstrap 3 Snippets",
 			"details": "https://github.com/JasonMortonNZ/bs3-sublime-plugin",
-			"labels": ["snippets"],
+			"labels": ["snippets", "bootstrap"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bootstrap 4 Autocomplete",
+			"details": "https://github.com/webchun/bootstrap-4-sublime-autocomplete",
+			"author": "Webchun",
+			"labels": ["auto-complete", "bootstrap"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -810,11 +1296,35 @@
 		},
 		{
 			"name": "Bootstrap 4 Snippets",
-			"details": "https://github.com/mdegoo/sublime-bootstrap4",
-			"labels": ["snippets","Bootstrap","Bootstrap4"],
+			"details": "https://github.com/alexanderankin/sublime-bootstrap4",
+			"labels": ["snippets", "bootstrap"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bootstrap 4x Autocomplete",
+			"details": "https://github.com/proficientdesigners/sublime-text-bs4-autocomplete",
+			"author": "Proficient Designers",
+			"labels": ["auto-complete", "bootstrap"],
+			"releases": [
+				{
+					"sublime_text": ">3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bootstrap 4x Snippets",
+			"details": "https://github.com/proficientdesigners/sublime-text-bs4-snippets",
+			"author": "Proficient Designers",
+			"labels": ["snippets", "bootstrap"],
+			"releases": [
+				{
+					"sublime_text": ">3000",
 					"tags": true
 				}
 			]
@@ -829,8 +1339,8 @@
 			]
 		},
 		{
-			"name": "Borat Ipsum",
-			"details": "https://github.com/Bakke/Borat-Ipsum",
+			"name": "BorkFilesSyntaxHighlighting",
+			"details": "https://github.com/frdmn/sublime-bork-files-syntax-highlighting",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -839,20 +1349,20 @@
 			]
 		},
 		{
-			"name": "Boron Color Scheme",
-			"details": "https://github.com/mjio/boron.tmtheme",
-			"labels": ["color scheme"],
+			"name": "Borliana Color Scheme",
+			"details": "https://github.com/Avijit-1234/Borliana-Color-Scheme",
+			"labels": ["color scheme", "dark", "minimalist"],
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Bottle",
 			"details": "https://github.com/eric-wieser/sublime-bottle",
-			"labels": ["snippets", "python", "language-syntax"],
+			"labels": ["language syntax", "snippets", "python"],
 			"releases": [
 				{
 					"sublime_text": ">=3103",
@@ -870,6 +1380,28 @@
 			]
 		},
 		{
+			"name": "bourbon_completions",
+			"details": "https://github.com/tysongach/bourbon-completions",
+			"labels": ["bourbon", "completions", "sass", "scss"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bow Tintin",
+			"details": "https://github.com/bowphp/sublimetext-extension",
+			"labels": ["php", "bow", "bowphp", "tintin", "language syntax", "bow tintin"],
+			"releases": [
+				{
+					"sublime_text": ">=3103",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Bower",
 			"details": "https://github.com/benschwarz/sublime-bower",
 			"releases": [
@@ -882,12 +1414,33 @@
 		{
 			"name": "BowerInjector",
 			"details": "https://github.com/ismnoiet/BowerInjector",
-			"issues": "https://github.com/ismnoiet/BowerInjector/issues",
-			"labels": ["bower injector","bower","inject","css","js"],
+			"labels": ["bower injector", "bower", "inject", "css", "js"],
 			"releases": [
 				{
 					"sublime_text": ">=3010",
-					"platforms": ["linux","osx","windows"],
+					"platforms": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"details": "https://github.com/vwheeler63/BoxDrawing",
+			"labels": ["box", "draw", "drawing", "line", "box drawing", "line drawing"],
+			"donate": "https://buymeacoffee.com/vwheeler63",
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BoxLang",
+			"details": "https://github.com/ortus-boxlang/sublimetext-boxlang",
+			"labels": ["boxlang", "cfml", "jvm", "formatting", "language syntax", "java", "build system", "completions", "auto-complete", "utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
 					"tags": true
 				}
 			]
@@ -916,20 +1469,33 @@
 		},
 		{
 			"details": "https://github.com/facelessuser/BracketHighlighter",
+			"labels": ["brackets"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"tags": "st2-"
+					"sublime_text": "3000 - 4200",
+					"tags": "st3-"
 				},
 				{
-					"sublime_text": ">=3000",
-					"tags": "st3-"
+					"sublime_text": ">=4201",
+					"tags": "st4-"
 				}
 			]
 		},
 		{
 			"name": "Brackets Color Scheme",
 			"details": "https://github.com/jwortmann/brackets-color-scheme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3170",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BracketSpacer",
+			"details": "https://github.com/mreq/BracketSpacer",
+			"labels": ["brackets"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -940,6 +1506,7 @@
 		{
 			"name": "Brainfuck",
 			"details": "https://github.com/Drako/SublimeBrainfuck",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -958,9 +1525,40 @@
 			]
 		},
 		{
+			"name": "Breadboard",
+			"details": "https://github.com/breadboard-xyz/taskmill-editor-sublime",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Breadcrumbs",
+			"details": "https://github.com/qbolec/Breadcrumbs",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BreakLines",
+			"details": "https://github.com/Moojuiceman/BreakLines",
+			"labels": ["break", "group", "split", "separate", "lines"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "BridleNSIS",
-			"details": "https://github.com/idleberg/BridleNSIS-Sublime-Text",
-			"labels": ["language syntax", "auto-complete", "nsis"],
+			"details": "https://github.com/idleberg/sublime-bridlensis",
+			"labels": ["auto-complete", "language syntax", "nsis"],
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -984,13 +1582,25 @@
 			]
 		},
 		{
-			"name": "Broadcast Color Scheme",
-			"details": "https://github.com/vinkla/broadcast-theme",
-			"labels": ["color scheme"],
+			"name": "Brittany",
+			"details": "https://github.com/eddiejessup/SublimeBrittany",
+			"author": "Elliot Marsden",
+			"labels": ["formatting", "haskell"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Broken Window",
+			"details": "https://github.com/ekalber/broken-window",
+			"labels": ["ruby on rails", "ruby", "static code analysis"],
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
@@ -1026,10 +1636,10 @@
 		{
 			"name": "Browser Sync",
 			"details": "https://github.com/iamdjones/sublime-text-browser-sync",
-			"releases":[
+			"releases": [
 				{
-					"sublime_text":">=3000",
-					"tags":true
+					"sublime_text": ">=3000",
+					"tags": true
 				}
 			]
 		},
@@ -1055,6 +1665,39 @@
 			]
 		},
 		{
+			"name": "BSScript",
+			"details": "https://github.com/rusiv/BSScript",
+			"labels": ["build system", "completions", "language syntax", "snippets"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "bst syntax",
+			"details": "https://github.com/hadisfr/bst-sublime-syntax",
+			"labels": ["language syntax", "latex", "tex", "bibtex"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BTstack HCI Packet Log Converter",
+			"details": "https://github.com/bluekitchen/btstack-packet-log",
+			"labels": ["btstack", "bluetooth"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Bubububububad and Boneyfied Color Schemes",
 			"details": "https://github.com/eibbors/Bubububububad",
 			"labels": ["color scheme"],
@@ -1062,15 +1705,6 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
-				}
-			]
-		},
-		{
-			"details": "https://bitbucket.org/lewisjosh/buffersbackup",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "default"
 				}
 			]
 		},
@@ -1107,7 +1741,40 @@
 			]
 		},
 		{
-			"details": "https://github.com/erinata/BuildParts",
+			"name": "Build System Input",
+			"details": "https://github.com/dhelonious/BuildSystemInput",
+			"labels": ["build system"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "build2",
+			"details": "https://github.com/build2/build2-sublime-text",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Buildifier",
+			"details": "https://github.com/mfilippov/sublime-buildifier",
+			"labels": ["build system", "bazel"],
+			"releases": [
+				{
+					"sublime_text": ">=4200",
+					"tags": true
+				}
+			]
+		},
+		{
+			"details": "https://github.com/misotomlam/BuildParts",
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -1116,12 +1783,89 @@
 			]
 		},
 		{
+			"name": "BuildSock",
+			"details": "https://github.com/iccir/BuildSock",
+			"releases": [
+				{
+					"sublime_text": ">=4200",
+					"platforms": ["osx", "linux"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Buildview",
+			"details": "https://github.com/rctay/sublime-text-buildview",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BuildX",
+			"details": "https://github.com/cj1128/sublime-buildx",
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bulk Renamer",
+			"details": "https://github.com/guille/sublime-bulk-renamer",
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Bullet",
-			"details": "https://github.com/erinata/SublimeBullet",
+			"details": "https://github.com/misotomlam/SublimeBullet",
 			"releases": [
 				{
 					"sublime_text": "<3000",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Bulma CSS Framework autocomplete",
+			"details": "https://github.com/leuchte/bulma-autocomplete",
+			"author": "Leuchte",
+			"labels": ["auto-complete"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bump",
+			"details": "https://github.com/yavorsky/Bump",
+			"labels": ["dependencies", "package", "version"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Bunch",
+			"details": "https://github.com/ttscoff/Sublime-Bunch",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"platforms": ["osx"],
+					"tags": true
 				}
 			]
 		},
@@ -1137,13 +1881,35 @@
 			]
 		},
 		{
-			"name": "Business Catalyst Liquid Snippets",
-			"details": "https://github.com/PhilMarcuson/business-catalyst-sublime-plugin",
-			"issues": "https://github.com/PhilMarcuson/business-catalyst-sublime-plugin/issues",
-			"labels": ["snippets"],
+			"name": "Butane",
+			"details": "https://github.com/jdoss/sublime-butane",
+			"labels": ["language syntax", "snippets", "yaml"],
+			"author": ["Joe Doss (jdoss)"],
+			"releases": [
+				{
+					"sublime_text": ">=4075",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BYOND",
+			"details": "https://github.com/Wirewraith/sublime-byond",
+			"labels": ["build system", "language syntax", "dream maker", "dream seeker", "dream daemon"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "BZW Language",
+			"details": "https://github.com/allejo/sublime-language-bzw",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
 					"tags": true
 				}
 			]

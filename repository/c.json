@@ -2,9 +2,21 @@
 	"schema_version": "3.0.0",
 	"packages": [
 		{
+			"name": "C Family Rewrite (C23 and C++23)",
+			"details": "https://github.com/camila314/C-Family-Rewrite",
+			"labels": ["language syntax", "c", "c++", "objc", "objc++", "objective-c"],
+			"description": "Complete modern rewrite of C/C++/ObjC/ObjC++ syntax",
+			"releases": [
+				{
+					"sublime_text": ">=4199",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "C Improved",
 			"details": "https://github.com/abusalimov/SublimeCImproved",
-			"labels": ["language syntax"],
+			"labels": ["language syntax", "c"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -15,6 +27,7 @@
 		{
 			"name": "C# Compile & Run",
 			"details": "https://github.com/chrokh/csharp-build-singlefile-sublime-text-2",
+			"labels": ["build system", "c#"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -25,6 +38,33 @@
 		{
 			"name": "C# Snippets",
 			"details": "https://github.com/etic/CSharpSnippets",
+			"labels": ["snippets", "c#"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "C++ & C Single File Builder - Minghang Yang",
+			"details": "https://github.com/inouetoukyou/C_CppSingleFileBuilder_MinghangYang",
+			"labels": ["build system", "c", "c++"],
+			"author": "Minghang Yang",
+			"description": "Build and Run in Terminal for Single File C & C++",
+			"releases": [
+				{
+					"sublime_text": ">3175",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "C++ Classhelper",
+			"details": "https://github.com/pr0grammr/cppclasshelper-sublime-text-plugin",
+			"author": "Fabian Schilf",
+			"labels": ["c++", "automation", "utilities", "file creation"],
+			"description": "Create C++ class with Headerfile",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -35,7 +75,7 @@
 		{
 			"name": "C++ Completions",
 			"details": "https://github.com/tushortz/CPP-Completions",
-			"labels": ["c++","completions", "auto-complete", "completion", "autocomplete", "snippet", "Completion"],
+			"labels": ["auto-complete", "completions", "snippets", "c++"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -46,7 +86,7 @@
 		{
 			"name": "C++ Snippets",
 			"details": "https://github.com/Rapptz/cpp-sublime-snippet",
-			"labels": ["snippets"],
+			"labels": ["snippets", "c++"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -57,7 +97,7 @@
 		{
 			"name": "C++ Starting Kit",
 			"details": "https://github.com/kodLite/cppStartingKit",
-			"labels": ["language syntax"],
+			"labels": ["language syntax", "c++"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -68,7 +108,7 @@
 		{
 			"name": "C++11",
 			"details": "https://github.com/noct/sublime-cpp11",
-			"labels": ["language syntax"],
+			"labels": ["language syntax", "c++"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -79,7 +119,7 @@
 		{
 			"name": "C++NamespaceTool",
 			"details": "https://github.com/myurtoglu/NamespaceTool",
-			"labels": ["c++", "text manipulation", "formatting", "language syntax", "refactoring"],
+			"labels": ["formatting", "language syntax", "refactoring", "text manipulation", "c++"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -90,17 +130,18 @@
 		{
 			"name": "C++YouCompleteMe",
 			"details": "https://github.com/glymehrvrd/CppYCM",
-			"labels": ["c++", "code completion", "syntax check"],
+			"labels": ["auto-complete", "linting", "c++"],
 			"releases": [
-			{
-				"sublime_text": ">=3000",
-				"tags": true
-			}
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
 			]
 		},
 		{
 			"name": "C0",
 			"details": "https://github.com/mahmoudalismail/SublimeC0",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -111,7 +152,7 @@
 		{
 			"name": "C11",
 			"details": "https://github.com/petervaro/C11",
-			"labels": ["language syntax"],
+			"labels": ["language syntax", "c"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -122,7 +163,7 @@
 		{
 			"name": "C99",
 			"details": "https://github.com/noct/sublime-c99",
-			"labels": ["language syntax"],
+			"labels": ["language syntax", "c"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -131,8 +172,42 @@
 			]
 		},
 		{
+			"name": "Cacher",
+			"details": "https://github.com/CacherApp/cacher-sublime",
+			"labels": ["snippets", "gist", "code library"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Caddyfile Syntax",
+			"details": "https://github.com/caddyserver/sublimetext",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Caffe Prototxt Syntax",
+			"details": "https://github.com/zironycho/sublime-caffe-prototxt-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CakePHP (Native)",
 			"details": "https://github.com/josegonzalez/sublimetext-cakephp",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -143,11 +218,21 @@
 		{
 			"name": "CakePHP (tmbundle)",
 			"details": "https://github.com/cakephp/cakephp-tmbundle",
-			"previous_names": ["CakePHP"],
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Calamity",
+			"details": "https://github.com/Pustur/calamity-sublime",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -162,8 +247,31 @@
 			]
 		},
 		{
+			"name": "Calendar Popup",
+			"labels": ["calendar", "utilities"],
+			"details": "https://github.com/blalor/SublimeCalendarPopup",
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CalorieMath",
+			"details": "https://github.com/shipandsail/CalorieMath",
+			"labels": ["nutrition", "calculator", "health"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Can I Use",
 			"details": "https://github.com/Azd325/sublime-text-caniuse",
+			"labels": ["caniuse"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -172,11 +280,24 @@
 			]
 		},
 		{
-			"details": "https://github.com/SublimeGit/CanISwitchToSublimeText3",
+			"name": "Candela Color Schemes",
+			"details": "https://github.com/schovi/candela-themes-sublime",
+			"labels": ["color scheme"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": ">=3149",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Candy Dark Color Scheme",
+			"details": "https://github.com/rahulsharmagg/Candy-Dark",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -184,7 +305,6 @@
 			"name": "caniuse_local",
 			"details": "https://github.com/leecade/caniuse_local",
 			"labels": ["caniuse", "offline"],
-			"previous_names": ["Can I Use(offline)"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -206,7 +326,19 @@
 			"name": "Canvas Snippets",
 			"details": "https://github.com/skadimoolam/Canvas-Snippets",
 			"author": "Adi",
-			"labels": ["snippets", "auto-complete", "canvas", "html5", "javascript"],
+			"labels": ["auto-complete", "snippets", "canvas", "html5", "javascript"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CAOS Syntax Highlighter",
+			"details": "https://github.com/KeyboardInterrupt/sublime-caos-syntax",
+			"author": "KeyboardInterrupt",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -227,7 +359,7 @@
 		},
 		{
 			"name": "Capo",
-			"details": "https://github.com/confa/capo",
+			"details": "https://github.com/kirillbuga/capo",
 			"labels": ["snippets"],
 			"releases": [
 				{
@@ -237,24 +369,9 @@
 			]
 		},
 		{
-			"name": "Cappuccino",
-			"details": "https://github.com/aparajita/Cappuccino-Sublime",
-			"labels": ["Cappuccino", "Objective-J", "language syntax"],
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "st2"
-				},
-				{
-					"sublime_text": ">=3000",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "CapRails",
 			"details": "https://github.com/schneidmaster/cap_rails",
-			"labels": ["Capistrano"],
+			"labels": ["capistrano"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -274,9 +391,9 @@
 			]
 		},
 		{
-			"name": "Carto",
-			"details": "https://github.com/yohanboniface/Carto-sublime",
-			"labels": ["Carto", "CartoCSS", "Mapnik", "OpenStreetMap", "language syntax"],
+			"name": "Carbon",
+			"details": "https://github.com/molnarmark/carbonsublime",
+			"labels": ["carbon", "carbon enhanced", "carbon now", "carbon now sh"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -285,8 +402,41 @@
 			]
 		},
 		{
+			"name": "Carbon Programming Language",
+			"details": "https://github.com/RohanVashisht1234/sublime_text_carbon_syntax_highlighter",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Carto",
+			"details": "https://github.com/yohanboniface/Carto-sublime",
+			"labels": ["language syntax", "auto-complete", "carto", "cartocss", "mapnik", "openstreetmap", "osm"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Carve",
+			"details": "https://github.com/markup-carve/sublime-carve",
+			"labels": ["language syntax", "carve", "markup", "djot"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Case Conversion",
-			"details": "https://github.com/jdc0589/CaseConversion",
+			"details": "https://github.com/jdavisclark/CaseConversion",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -315,6 +465,51 @@
 			]
 		},
 		{
+			"name": "Cataracted Dark Color Scheme",
+			"details": "https://github.com/betraying/cataracted-dark-sublime-text",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Catkin Builder",
+			"details": "https://github.com/ZacharyTaylor/Catkin-Builder",
+			"labels": ["build system"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Catppuccin color schemes",
+			"details": "https://github.com/catppuccin/sublime-text",
+			"author": ["Catppuccin"],
+			"labels": ["color scheme", "dark", "light"],
+			"releases": [
+				{
+					"sublime_text": ">=3100",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cattleya Color Scheme",
+			"details": "https://github.com/patrickfatrick/cattleya-theme-sublime",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CBP Syntax Highlighter",
 			"details": "https://github.com/destruc7i0n/CBP_Sublime",
 			"labels": ["minecraft", "language syntax"],
@@ -329,7 +524,6 @@
 			"name": "CComplete",
 			"details": "https://github.com/ibensw/CComplete",
 			"labels": ["auto-complete"],
-			"previous_names": ["C Complete"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -349,11 +543,27 @@
 			]
 		},
 		{
+			"name": "CDNUpdates",
+			"details": "https://github.com/HorlogeSkynet/CDNUpdates",
+			"labels": ["cdn", "updates", "web development"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Ceedling",
 			"details": "https://github.com/SublimeText/Ceedling",
 			"releases": [
 				{
 					"sublime_text": "<3000",
-					"branch": "master"
+					"tags": "st2-"
+				},
+				{
+					"sublime_text": ">=3000",
+					"tags": true
 				}
 			]
 		},
@@ -374,6 +584,17 @@
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cert Tools",
+			"details": "https://github.com/Gui13/sublime-certtools",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"platforms": ["osx", "linux"],
 					"tags": true
 				}
 			]
@@ -400,8 +621,8 @@
 		},
 		{
 			"name": "CFDocs",
-			"details": "https://github.com/writecodedrinkcoffee/sublime-cfdocs",
-			"labels": ["cfdocs", "cfml", "lucee", "railo", "coldfusion", "docs", "documentation", "search" ],
+			"details": "https://github.com/mikesprague/sublime-cfdocs",
+			"labels": ["cfdocs", "cfml", "lucee", "railo", "coldfusion", "documentation", "search"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -434,6 +655,7 @@
 		{
 			"name": "CFG Configuration Syntax Highlighting",
 			"details": "https://github.com/aronj/CFGGameConfigurationSyntax",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -447,7 +669,15 @@
 			"labels": ["language syntax", "cfml", "coldfusion", "lucee"],
 			"releases": [
 				{
-					"sublime_text": ">=3083",
+					"sublime_text": "<4084",
+					"tags": "st3-v"
+				},
+				{
+					"sublime_text": "4084 - 4212",
+					"tags": "st4084-v"
+				},
+				{
+					"sublime_text": ">=4213",
 					"tags": true
 				}
 			]
@@ -465,6 +695,7 @@
 		{
 			"name": "CForm",
 			"details": "https://github.com/beaknit/cform",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -500,7 +731,7 @@
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
@@ -515,6 +746,27 @@
 			]
 		},
 		{
+			"name": "Chains",
+			"details": "https://github.com/hc-12/chains",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ChaiScript",
+			"details": "https://github.com/ChaiScript/sublimetext-chaiscript",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3103",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Change Tracker",
 			"details": "https://github.com/alek-sys/ChangeTracker",
 			"releases": [
@@ -525,8 +777,20 @@
 			]
 		},
 		{
+			"name": "ChannelRepositoryTools",
+			"author": "Will Bond (wbond)",
+			"details": "https://github.com/wbond/ChannelRepositoryTools",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "ChapelLang",
 			"details": "https://github.com/acrosby/sublimetext-chapel",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -555,43 +819,21 @@
 				}
 			]
 		},
-				{
-			"name": "Charcoal",
-			"details": "https://github.com/Dnld/charcoal-color-scheme",
-			"labels": ["color scheme"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
 		{
-			"name": "Chatscript Syntax",
-			"details": "https://github.com/joshuasnowball/chatscript-tmlanguage",
+			"name": "Charmci",
+			"details": "https://github.com/matthiasdiener/Charmci-Sublime-Syntax",
+			"description": "Syntax highlighting for Charm++ .ci files",
 			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "*",
+					"sublime_text": ">=3092",
 					"tags": true
 				}
 			]
 		},
 		{
-			"name": "CHeaders",
-			"details": "https://github.com/leoxnidas/CHeaders",
-			"labels": ["C", "C++"],
-			"releases": [
-				{
-					"sublime_text": ">=3000",
-					"platforms": ["windows", "linux"],
-					"tags": true
-				}
-			]
-		},
-		{
-			"name": "Cheat Sheets",
-			"details": "https://github.com/dmikalova/sublime-cheat-sheets",
+			"name": "cheat_sh",
+			"details": "https://github.com/gauravk-in/cheat.sh-sublime-plugin",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -612,30 +854,9 @@
 		{
 			"name": "Cheatsheet",
 			"author": "Victor Rachieru",
-			"description" : "Quick reference for those pesky little details that just won't stay in your head.",
+			"description": "Quick reference for those pesky little details that just won't stay in your head.",
 			"details": "https://github.com/vrachieru/cheatsheet",
-			"issues": "https://github.com/vrachieru/cheatsheet/issues",
 			"labels": ["cheatsheet", "documentation", "snippets", "utilities"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
-			"name": "Cheatsheets Rails",
-			"details": "https://github.com/OrelSokolov/Cheatsheets-Rails",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
-			"name": "ChecksumUPC",
-			"details": "https://github.com/Darimart/st3-checksumupc",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -681,11 +902,11 @@
 		},
 		{
 			"name": "Chef",
-			"details": "https://github.com/cabeca/SublimeChef",
+			"details": "https://github.com/sous-chefs/SublimeChef",
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
@@ -710,8 +931,49 @@
 			]
 		},
 		{
-			"name": "ChineseLocalization",
-			"details": "https://github.com/rexdf/Chinese-Localization",
+			"name": "chester-atom",
+			"details": "https://github.com/gborges0727/chester-atom-sublime",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Chick",
+			"details": "https://github.com/Satoh-D/Chick",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Chinese Words Cutter",
+			"details": "https://github.com/absop/ChineseTokenizer",
+			"labels": ["chinese", "中文", "分词", "选词"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Chinese-English Bilingual Dictionary",
+			"details": "https://github.com/divinites/cndict",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ChineseLocalizations",
+			"details": "https://github.com/rexdf/ChineseLocalization",
 			"labels": ["localization", "chinese", "中文", "japanese", "日本語"],
 			"releases": [
 				{
@@ -746,9 +1008,20 @@
 			]
 		},
 		{
-			"name": "ChineseTranslator",
-			"details": "https://github.com/toaol/sublime-translate",
-			"labels": ["中文", "翻译", "translate"],
+			"name": "Chipper",
+			"details": "https://github.com/andymaster01/chipper_syntax_sublime_text",
+			"labels": ["chipper", "chip8", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3084",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ChipseaAssembly",
+			"details": "https://github.com/junglefive/ChipseaAssembly",
+			"labels": ["chipsea", "csassembly", "language syntax"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -768,18 +1041,30 @@
 			]
 		},
 		{
-			"name": "Choice Script",
-			"details": "https://github.com/mrsonord/choicescript",
+			"name": "ChoiceScript",
+			"details": "https://github.com/fawkesy/choicescript-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "choo snippets",
+			"details": "https://github.com/kareniel/sublime-choo-snippets",
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "ChordPro",
 			"details": "https://github.com/kudanai/sublime-chordpro",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -810,6 +1095,18 @@
 			]
 		},
 		{
+			"name": "Chrome Color Scheme",
+			"description": "Syntax theme mimicking Chrome Developer Tools",
+			"details": "https://github.com/mapsiter/Chrome-Color-Scheme",
+			"labels": ["color scheme", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Chrome Snippets",
 			"details": "https://github.com/ismnoiet/ChromeSnippets",
 			"releases": [
@@ -825,6 +1122,47 @@
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Chromeless",
+			"details": "https://github.com/ggets/Sublime_Chromeless",
+			"labels": ["window manipulation", "fullscreen", "layout", "titlebar", "title bar", "chrome"],
+			"author": "GGets",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": ["windows", "linux"],
+					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4096",
+					"platforms": ["windows"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ChromeREPL",
+			"details": "https://github.com/acarabott/ChromeREPL",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ChromiumXRefs",
+			"author": "Josh Karlin",
+			"description": "Shows Chromium code cross-references from cs.chromium.org",
+			"details": "https://github.com/karlinjf/ChromiumXRefs",
+			"labels": ["chrome", "chromium", "cross reference", "references", "code search", "call graph"],
+			"releases": [
+				{
+					"sublime_text": ">=3118",
 					"tags": true
 				}
 			]
@@ -863,6 +1201,27 @@
 			]
 		},
 		{
+			"name": "CIDR Convert",
+			"details": "https://github.com/shenanigans123/cidr_convert",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Circuits",
+			"details": "https://github.com/jdpatt/circuits",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Cirru",
 			"details": "https://github.com/cirru/sublime-cirru",
 			"labels": ["language syntax"],
@@ -874,12 +1233,25 @@
 			]
 		},
 		{
-			"name": "Cisco Syntax Highlighter",
-			"details": "https://github.com/tunnelsup/sublime-cisco-syntax",
+			"name": "Cisco",
+			"details": "https://github.com/mburknoe/CiscoSyntax-Badwifi-Sublime-syntax",
+			"previous_names": ["Cisco Syntax Highlighter"],
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CiscoCollab",
+			"details": "https://github.com/tonynupe/CiscoCollab",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
 				}
 			]
 		},
@@ -905,9 +1277,46 @@
 			]
 		},
 		{
+			"name": "CiteTeX",
+			"details": "https://github.com/alex1632/citetex",
+			"labels": ["latex", "tex", "cite"],
+			"author": "Alexander K.",
+			"releases": [
+				{
+					"platforms": ["*"],
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Civic Color Scheme",
+			"details": "https://github.com/AntoineBoulanger/civic",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CJSX Syntax",
 			"details": "https://github.com/Guidebook/sublime-cjsx",
-			"labels": ["CJSX", "syntax"],
+			"labels": ["cjsx", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3103",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Claat Snippets",
+			"details": "https://github.com/ucl-casa-ce/claat-snippets-sublime",
+			"homepage": "https://www.connected-environments.org",
+			"author": "sjg",
+			"labels": ["snippets"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -918,7 +1327,7 @@
 		{
 			"name": "Clafer Tools",
 			"details": "https://github.com/gsdlab/ClaferToolsST",
-			"labels": ["Clafer", "Compiler", "Instance Generator"],
+			"labels": ["language syntax", "clafer", "compiler", "instance generator"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -929,7 +1338,7 @@
 		{
 			"name": "Clang Format",
 			"details": "https://github.com/rosshemsley/SublimeClangFormat",
-			"labels": ["Clang", "Format", "Beautifier", "Formatter", "C", "C++"],
+			"labels": ["formatting", "clang", "c", "c++"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -940,7 +1349,7 @@
 		{
 			"name": "Clang-Complete",
 			"details": "https://github.com/lvzixun/clang-complete",
-			"labels": ["Clang", "Completion", "C", "C++", "OC"],
+			"labels": ["completions", "clang", "c", "c++", "objective-c"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -952,7 +1361,7 @@
 		{
 			"name": "ClangAutoComplete",
 			"details": "https://github.com/pl-ca/ClangAutoComplete",
-			"labels": ["Clang", "Completion", "C", "C++"],
+			"labels": ["completions", "clang", "c", "c++"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -961,10 +1370,31 @@
 			]
 		},
 		{
+			"name": "Clannad Theme",
+			"details": "https://github.com/lemorage/sublime-clannad-theme",
+			"labels": ["theme", "color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Clarion",
 			"details": "https://github.com/fushnisoft/SublimeClarion",
 			"labels": ["language syntax"],
-			"previous_names": ["SublimeClarion"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Class Navigator",
+			"details": "https://github.com/malexer/SublimeClassNavigator",
+			"labels": ["code navigation"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -974,10 +1404,43 @@
 		},
 		{
 			"name": "ClassName",
-			"details": "https://github.com/lite3/Sublime-ClassName",
+			"details": "https://github.com/litefeel/Sublime-ClassName",
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Claude Code IDE",
+			"details": "https://github.com/Cognisant-llc/sublime-claude-code",
+			"labels": ["ai", "claude", "diff"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ClaudeSublime",
+			"details": "https://gitlab.com/petr.jakub/claudesublime",
+			"labels": ["claude", "anthropic", "ai", "rsync", "sync"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Claudette",
+			"details": "https://github.com/barryceelen/Claudette",
+			"labels": ["ai", "claude"],
+			"releases": [
+				{
+					"sublime_text": ">=4075",
 					"tags": true
 				}
 			]
@@ -990,6 +1453,17 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "clean-css",
+			"details": "https://github.com/1000ch/Sublime-clean-css",
+			"labels": ["formatting", "css"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -1014,8 +1488,50 @@
 			]
 		},
 		{
+			"name": "ClearConsole",
+			"details": "https://github.com/saadq/ClearConsole",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ClearCursorsCarets",
+			"details": "https://github.com/evandrocoan/ClearCursorsCarets",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Click",
 			"details": "https://github.com/drbarrett/click-sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Click To Partial",
+			"details": "https://github.com/alvesjtiago/click-to-partial",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Clickability Velocity",
+			"details": "https://github.com/user004/Clickability-Velocity",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1025,10 +1541,31 @@
 		},
 		{
 			"name": "Clickable URLs",
-			"details": "https://github.com/leonid-shevtsov/ClickableUrls_SublimeText",
+			"details": "https://github.com/pakhromov/ClickableUrls",
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Clickable WSDL",
+			"details": "https://github.com/lwilli/ClickableWSDL",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ClickableRequires",
+			"details": "https://github.com/hajnalben/ClickableRequires",
+			"labels": ["require", "node", "javascript", "js"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
 					"tags": true
 				}
 			]
@@ -1075,10 +1612,23 @@
 		{
 			"name": "CLIPS Rules",
 			"details": "https://github.com/psicomante/CLIPS-sublime",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Clojure Sublimed",
+			"details": "https://github.com/tonsky/Clojure-Sublimed",
+			"labels": ["clojure", "repl", "nrepl", "language syntax"],
+			"donate": "https://www.patreon.com/tonsky",
+			"releases": [
+				{
+					"sublime_text": ">=4075",
+					"tags": true
 				}
 			]
 		},
@@ -1095,12 +1645,21 @@
 		{
 			"name": "CloneFile",
 			"details": "https://github.com/shagabutdinov/sublime-clone-file",
-			"donate": "https://github.com/shagabutdinov/sublime-enhanced/blob/master/readme-donations.md",
 			"labels": ["sublime-enhanced"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Close All Untouched Files",
+			"details": "https://github.com/frame/CloseAllUntouchedFiles-sublime",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -1145,23 +1704,44 @@
 			]
 		},
 		{
+			"name": "CloseGroupAndAppend",
+			"details": "https://github.com/davidhcefx/CloseGroupAndAppend",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CloseOtherWindows",
 			"details": "https://github.com/werkzeugh/CloseOtherWindows_SublimePlugin",
 			"releases": [
-			{
-				"sublime_text": "*",
-				"tags": true
-			}
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
 			]
 		},
 		{
 			"name": "CloseTabsLeft",
-			"details":"https://github.com/deXterbed/CloseTabsLeft",
+			"details": "https://github.com/deXterbed/CloseTabsLeft",
 			"releases": [
-			{
-				"sublime_text": "<3000",
-				"tags": true
-			}
+				{
+					"sublime_text": "<3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CloudFormation Validation",
+			"details": "https://github.com/Coolstuff14/sublime-cloudformationbuild",
+			"labels": ["build system"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
 			]
 		},
 		{
@@ -1175,20 +1755,42 @@
 			]
 		},
 		{
+			"name": "CloudWatchLogs",
+			"details": "https://github.com/rnhurt/SublimeText-CloudWatchLogs",
+			"labels": ["aws", "cloudwatch", "logs"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CMake",
 			"details": "https://github.com/zyxar/Sublime-CMakeLists",
 			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">=3154",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CMakeBuilder",
+			"details": "https://github.com/rwols/CMakeBuilder",
+			"labels": ["workflow", "build system"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "CMakeEditor",
 			"details": "https://github.com/thenewvu/SublimeCMakeEditor",
-			"labels": ["language syntax", "auto-complete", "documentation"],
+			"labels": ["auto-complete", "documentation", "language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1197,9 +1799,50 @@
 			]
 		},
 		{
-			"name": "CMakeSnippets",
-			"details": "https://bitbucket.org/sevas/sublime_cmake_snippets",
-			"labels": ["snippets", "completion", "auto-complete"],
+			"name": "CMakeFormat",
+			"details": "https://github.com/jasjuang/sublime_cmake_format",
+			"labels": ["formatting", "cmake"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CMB snippets",
+			"details": "https://github.com/lubusIN/CMB-sublime-snippets",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "cmd-caller",
+			"details": "https://github.com/esphas/cmd-caller",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cmder",
+			"details": "https://github.com/exiahuang/Cmder",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cml Syntax Highlight",
+			"details": "https://github.com/quyatong/cml-syntax-highlight",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1230,9 +1873,35 @@
 			]
 		},
 		{
-			"name": "Cndict",
-			"details": "https://github.com/divinites/cndict",
-			"previous_names": ["Youdao English-Chinese Translate"],
+			"name": "CNC BoschRexroth MTX",
+			"details": "https://github.com/deathaxe/sublime-mtx",
+			"labels": ["completions", "language syntax", "snippets"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CNC Sinumerik",
+			"details": "https://github.com/deathaxe/sublime-s840d",
+			"labels": ["completions", "language syntax", "snippets"],
+			"releases": [
+				{
+					"sublime_text": "3153 - 3300",
+					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "coala",
+			"details": "https://github.com/coala/coala-sublime",
+			"labels": ["linting"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -1241,9 +1910,8 @@
 			]
 		},
 		{
-			"name": "coala",
-			"details": "https://github.com/coala-analyzer/coala-sublime",
-			"labels": ["linting"],
+			"name": "CoberturaCoverage",
+			"details": "https://github.com/jeffrand/CoberturaCoverage",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -1254,7 +1922,7 @@
 		{
 			"name": "COBOL Syntax",
 			"details": "https://bitbucket.org/bitlang/sublime_cobol",
-			"labels": ["language syntax", "completion"],
+			"labels": ["language syntax", "completions"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1288,6 +1956,17 @@
 			"name": "Coconut",
 			"details": "https://github.com/evhub/sublime-coconut",
 			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cocos Creator Snippet",
+			"details": "https://github.com/lyzz0612/Cocos-Creator-Snippet",
+			"labels": ["snippets"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1341,6 +2020,27 @@
 			]
 		},
 		{
+			"name": "Codam Headers",
+			"details": "https://github.com/vincentvis/Sublime-Text-Codam-Headers",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Coddy Colour Scheme",
+			"labels": ["color scheme"],
+			"details": "https://github.com/codetickdev/coddy",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Code Cast",
 			"details": "https://github.com/mraiur/CodeCast",
 			"labels": ["code", "cast", "share", "codecast"],
@@ -1354,7 +2054,17 @@
 		{
 			"name": "Code Champion",
 			"details": "https://github.com/Atbox/CodeChampion",
-			"labels": ["utilities", "utils", "utility"],
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Code Color",
+			"details": "https://github.com/vincenzopalazzo/codecolor",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1407,27 +2117,6 @@
 			]
 		},
 		{
-			"name": "Code2Docs Documentation Generator (docco)",
-			"details": "https://github.com/tikot/sublime-code2docs",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
-			"name": "Codebug",
-			"details": "https://github.com/hbarroso/Codebug",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"platforms": "osx",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "Codec",
 			"details": "https://github.com/furikake/sublime-codec",
 			"releases": [
@@ -1458,13 +2147,63 @@
 			]
 		},
 		{
-			"name": "CodeFormatter",
-			"details": "https://github.com/akalongman/sublimetext-codeformatter",
-			"labels": ["formatting", "utilities", "php", "css", "javascript", "html", "python", "automation", "indent"],
-			"author": "Avtandil Kikabidze aka LONGMAN",
+			"name": "CodeContinue",
+			"details": "https://github.com/kXborg/codeContinue",
+			"labels": ["auto-complete", "ai", "llm", "code completion"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeDrafts",
+			"details": "https://github.com/subeeshb/codedrafts_sublime_plugin",
+			"labels": ["code sharing", "snippets", "utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeFall Color Scheme",
+			"details": "https://github.com/EncryptEx/CodeFall",
+			"labels": ["color scheme"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Codeforces Util",
+			"details": "https://github.com/shankhs/CodeforcesUtil",
+			"homepage": "https://www.shankhs.com",
+			"author": "shankhs",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeFormatter",
+			"details": "https://github.com/akalongman/sublimetext-codeformatter",
+			"labels": ["formatting", "utilities", "php", "css", "javascript", "html", "python", "automation", "indentation"],
+			"author": "Avtandil Kikabidze aka LONGMAN",
+			"releases": [
+				{
+					"sublime_text": "<3000",
+					"tags": "st2-"
+				},
+				{
+					"sublime_text": ">=3000",
 					"tags": true
 				}
 			]
@@ -1477,6 +2216,28 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "CodeIgniter 3 Snippets",
+			"details": "https://github.com/agoenks29D/Codeigniter-3-Sublime-Snippets",
+			"labels": ["snippets"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeIgniter 4 Snippets",
+			"details": "https://github.com/mpmont/ci4-snippets",
+			"labels": ["snippets"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -1514,7 +2275,7 @@
 		{
 			"name": "Codeivate",
 			"details": "https://github.com/codeivate/codeivate-st",
-			"issues": "http://codeivate.userecho.com/",
+			"issues": "https://codeivate.userecho.com/",
 			"labels": ["code sharing", "analytics"],
 			"releases": [
 				{
@@ -1530,7 +2291,7 @@
 		{
 			"name": "CodeKit",
 			"details": "https://github.com/ManxStef/sublime-codekit",
-			"labels": ["language syntax", "auto-complete"],
+			"labels": ["auto-complete", "language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1551,19 +2312,42 @@
 			]
 		},
 		{
-			"name": "Codepad.org Paste Plugin",
-			"details": "https://github.com/dangelov/Paste-Codepad.org",
+			"name": "CodeLines",
+			"details": "https://github.com/absop/ST-CodeLines",
+			"labels": ["analytics", "statistics", "status bar", "utilities"],
+			"author": "absop",
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeMap",
+			"details": "https://github.com/oleg-shilo/sublime-codemap",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
-					"branch": "master"
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Codemp",
+			"details": "https://github.com/hexedtech/codemp-sublime",
+			"labels": ["collaborative", "crdt", "editing"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "CodePresenter",
 			"details": "https://github.com/fwph/codepresenter",
-			"labels":["presentation"],
+			"labels": ["presentation"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -1593,6 +2377,50 @@
 			]
 		},
 		{
+			"name": "CodeShark",
+			"details": "https://github.com/aroliant/codeshark-sublime",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeShot",
+			"details": "https://github.com/yasinahmed/CodeShot",
+			"author": "Yasin Jagral",
+			"labels": ["code", "screenshot", "clipboard", "windows"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"platforms": ["windows"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeStats",
+			"details": "https://github.com/code-stats/code-stats-sublime",
+			"labels": ["analytics", "statistics"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeStory",
+			"details": "https://github.com/dperetti/sublime-codestory",
+			"releases": [
+				{
+					"sublime_text": ">=3070",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CodeTestSwitcher",
 			"details": "https://github.com/maltize/sublime-text-code-test-switcher",
 			"releases": [
@@ -1603,12 +2431,49 @@
 			]
 		},
 		{
+			"name": "CodeTime",
+			"details": "https://github.com/swdotcom/swdc-sublime",
+			"labels": ["utilities", "status bar", "javascript", "google", "productivity"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CodeTimeTracker",
+			"details": "https://github.com/barretov/CodeTimeTracker",
+			"author": "Victor Eduardo Barreto",
+			"labels": ["time tracker"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CodeWrapper",
 			"details": "https://github.com/erbridge/CodeWrapper",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
-					"branch": "master"
+					"branch": "main"
+				}
+			]
+		},
+		{
+			"name": "Codex",
+			"details": "https://github.com/yaroslavyaroslav/CodexSublime",
+			"previous_names": ["CodexAI"],
+			"labels": ["mcp", "agents", "openai", "gemini", "claude", "anthropic", "llm", "deepseek", "qwen"],
+			"donate": "https://github.com/sponsors/yaroslavyaroslav",
+			"releases": [
+				{
+					"sublime_text": ">=4205",
+					"tags": true
 				}
 			]
 		},
@@ -1656,6 +2521,7 @@
 		{
 			"name": "CoffeeAngular Syntax",
 			"details": "https://github.com/ukyo/CoffeeAngular.tmLanguage",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1684,23 +2550,33 @@
 			]
 		},
 		{
-			"details": "https://bitbucket.org/dotCypress/coffeelint",
-			"labels": ["linting"],
+			"name": "CoffeeScript",
+			"details": "https://github.com/SublimeText/CoffeeScript",
+			"labels": ["language syntax", "linting", "snippets", "coffeescript"],
+			"previous_names": ["Better CoffeeScript"],
 			"releases": [
 				{
+					"sublime_text": ">=4143",
+					"tags": "4143-"
+				},
+				{
+					"sublime_text": "3143 - 4142",
+					"tags": "3000-"
+				},
+				{
 					"sublime_text": "<3000",
-					"branch": "default"
+					"tags": true
 				}
 			]
 		},
 		{
-			"name": "CoffeeScript",
-			"details": "https://github.com/Xavura/CoffeeScript-Sublime-Plugin",
-			"labels": ["language syntax"],
+			"name": "CoffeeScript Ddry Snippets",
+			"details": "https://github.com/ddry/ddry-sublime-coffee-snippets",
+			"labels": ["snippets"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -1716,6 +2592,7 @@
 		},
 		{
 			"details": "https://github.com/jisaacks/CoffeeScriptHaml",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1724,9 +2601,19 @@
 			]
 		},
 		{
+			"details": "https://github.com/SublimeText/Coi",
+			"labels": ["completions", "language syntax", "snippets"],
+			"releases": [
+				{
+					"sublime_text": ">=4180",
+					"tags": "4180-"
+				}
+			]
+		},
+		{
 			"name": "ColdBox Platform",
-			"details": "https://github.com/lmajano/cbox-coldbox-sublime",
-			"labels": ["ColdBox", "WireBox", "MockBox", "LogBox", "TestBox", "ColdFusion"],
+			"details": "https://github.com/ColdBox/coldbox-sublime",
+			"labels": ["snippets", "coldbox", "cachebox", "logbox", "testbox", "wirebox", "boxlang"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1736,6 +2623,7 @@
 		},
 		{
 			"details": "https://github.com/SublimeText/ColdFusion",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -1746,7 +2634,50 @@
 		{
 			"name": "ColdFusion Docs Launcher",
 			"details": "https://github.com/linkarys/CFDocsLauncher",
-			"previous_names": ["CFDocsLauncher"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CollaBroText",
+			"details": "https://github.com/shantanu3637/CollaBroText",
+			"releases": [
+				{
+					"sublime_text": ">=3084",
+					"platforms": ["linux"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Collider Snippets",
+			"details": "https://github.com/simonsinclair/collider-snippets",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ColobotSyntaxHighlighting",
+			"details": "https://github.com/MrSimbax/sublime-colobot-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3084",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Color Highlight",
+			"details": "https://github.com/SublimeText/ColorHighlight",
+			"author": ["Kronuz"],
+			"labels": ["color", "highlight", "highlighter", "hex", "rgb", "hsl"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1760,24 +2691,24 @@
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
-			"name": "Color Scheme - AmyCable",
-			"details": "https://github.com/jolleyjoe/sublime-amycable-theme",
-			"labels": ["color scheme"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Color Scheme - Baara Dark",
 			"details": "https://github.com/jobedom/sublime-baara-dark",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Color Scheme - Bass",
+			"details": "https://github.com/53v3n3d4/Color-Scheme-Bass",
 			"labels": ["color scheme"],
 			"releases": [
 				{
@@ -1798,8 +2729,30 @@
 			]
 		},
 		{
+			"name": "Color Scheme - CoderPad",
+			"details": "https://github.com/marwan37/CoderPad-Color-Scheme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Color Scheme - Creamy",
 			"details": "https://github.com/quimcalpe/sublime-creamy-theme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Color Scheme - Dracula Neue",
+			"details": "https://github.com/facelessuser/sublime-dracula-scheme",
 			"labels": ["color scheme"],
 			"releases": [
 				{
@@ -1820,10 +2773,20 @@
 			]
 		},
 		{
+			"name": "Color Scheme - Eazy Light",
+			"details": "https://github.com/txdm/Eazy-Light",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Color Scheme - Eggplant Parm",
 			"details": "https://github.com/mimshwright/sublime-eggplant-parm",
 			"labels": ["color scheme"],
-			"previous_names": ["Eggplant Parm Color Scheme"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1835,11 +2798,21 @@
 			"name": "Color Scheme - Frontend Delight",
 			"details": "https://github.com/bernatfortet/sublime-frontend-delight",
 			"labels": ["color scheme"],
-			"previous_names": ["Frontend Delight Theme"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Color Scheme - Gerbus",
+			"details": "https://github.com/gerbus/sublime-color-scheme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3152",
+					"tags": true
 				}
 			]
 		},
@@ -1855,25 +2828,25 @@
 			]
 		},
 		{
-			"name": "Color Scheme - JustBeforeDawn",
-			"details": "https://github.com/jolleyjoe/sublime-justBeforeDawn-theme",
-			"labels": ["color scheme"],
+			"name": "Color Scheme - Legacy",
+			"details": "https://github.com/SublimeText/LegacyColorSchemes",
+			"labels": ["color scheme", "legacy"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">3131",
+					"tags": true
 				}
 			]
 		},
 		{
-			"name": "Color Scheme - Nice Blue Soda",
-			"details": "https://bitbucket.org/DanielSiepmann/color-scheme-nice-blue-soda",
-			"author": "Daniel Siepmann",
+			"name": "Color Scheme - Pastels UI",
+			"author": "E1ectroN",
+			"details": "https://github.com/solo-s/sublime-pastels-ui",
 			"labels": ["color scheme"],
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "default"
+					"tags": true
 				}
 			]
 		},
@@ -1886,17 +2859,6 @@
 				{
 					"sublime_text": "*",
 					"tags": true
-				}
-			]
-		},
-		{
-			"name": "Color Scheme - saulhudson",
-			"details": "https://github.com/saulhudson/saulhudson-color-schemes",
-			"labels": ["color scheme"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
 				}
 			]
 		},
@@ -1919,6 +2881,17 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Color Scheme - Steadfast",
+			"details": "https://github.com/ello-lithuania/sublime-steadfast-color-schemes",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3149",
+					"tags": true
 				}
 			]
 		},
@@ -1947,7 +2920,17 @@
 		},
 		{
 			"name": "Color Scheme - Yotsuba",
-			"details": "https://github.com/haruismywaifu/sublime-yotsuba",
+			"details": "https://github.com/Karegohan-And-Kamehameha/sublime-yotsuba",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Color Scheme Categorizer",
+			"details": "https://github.com/maxim/ColorSchemeCategorizer",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -1969,6 +2952,7 @@
 		{
 			"name": "Colorcoder",
 			"details": "https://github.com/vprimachenko/Sublime-Colorcoder",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -1981,11 +2965,59 @@
 			]
 		},
 		{
-			"details": "https://github.com/facelessuser/ColorHelper",
+			"details": "https://github.com/braver/ColorConverter",
+			"donate": "https://ko-fi.com/koenlageveen",
+			"labels": ["css", "colors", "utilities"],
+			"previous_names": ["Color Convert", "CSS Color Converter", "Hex to HSL Color Converter", "Hex to RGB Converter", "Hex-to-RGBA"],
 			"releases": [
 				{
-					"sublime_text": ">=3080",
+					"sublime_text": ">=4143",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Colored Comments",
+			"details": "https://github.com/TheSecEng/ColoredComments",
+			"author": "Terminal / TheSecEng",
+			"labels": ["colorization", "colors", "comments"],
+			"releases": [
+				{
+					"sublime_text": "3170 - 3999",
 					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"details": "https://github.com/facelessuser/ColorHelper",
+			"labels": ["color", "preview", "utilities"],
+			"releases": [
+				{
+					"sublime_text": "3170 - 3999",
+					"tags": "st3a-"
+				},
+				{
+					"sublime_text": "4000 - 4200",
+					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4201",
+					"tags": "st4-"
+				}
+			]
+		},
+		{
+			"details": "https://github.com/braver/ColorHints",
+			"donate": "https://ko-fi.com/koenlageveen",
+			"labels": ["css", "colors", "utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=3200",
+					"tags": true
 				}
 			]
 		},
@@ -2020,13 +3052,34 @@
 			]
 		},
 		{
-			"name": "Colorsublime",
-			"details": "https://github.com/Colorsublime/Colorsublime-Plugin",
-			"labels": ["color scheme"],
-			"previous_names": ["Color Switch"],
+			"name": "ColorSchemeUnit",
+			"previous_names": ["color_scheme_unit"],
+			"details": "https://github.com/gerardroche/sublime-color-scheme-unit",
+			"labels": ["color scheme", "testing"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Colorsublime",
+			"details": "https://github.com/Colorsublime/Colorsublime-Plugin",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "colorToVal",
+			"details": "https://github.com/yh418807968/colorToVal",
+			"releases": [
+				{
+					"sublime_text": "*",
 					"tags": true
 				}
 			]
@@ -2038,21 +3091,6 @@
 			"releases": [
 				{
 					"sublime_text": ">=3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
-			"name": "COLT",
-			"details": "https://github.com/code-orchestra/colt-sublime-plugin",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				},
-				{
-					"sublime_text": ">=3000",
-					"base": "https://github.com/code-orchestra/colt-sublime3-plugin",
 					"branch": "master"
 				}
 			]
@@ -2074,13 +3112,23 @@
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Column Sort",
 			"details": "https://github.com/MatiMax/ColumnSort",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ColumnMassage",
+			"details": "https://github.com/yangshuairocks/ColumnMassage",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -2110,11 +3158,42 @@
 			]
 		},
 		{
-			"name": "Combyne",
-			"details": "https://github.com/kadamwhite/Sublime-Combyne",
+			"name": "Combiner",
+			"details": "https://github.com/bite-your-idols/Combiner",
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Combyne",
+			"details": "https://github.com/kadamwhite/Sublime-Combyne",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ComicSansToggle",
+			"details": "https://github.com/seangoedecke/sublime-comic-sans-toggle/",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Commandbox",
+			"details": "https://github.com/Ortus-Solutions/sublime-commandbox",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
 					"tags": true
 				}
 			]
@@ -2140,6 +3219,39 @@
 			]
 		},
 		{
+			"name": "CommandsBrowser",
+			"details": "https://github.com/Sublime-Instincts/CommandsBrowser",
+			"labels": ["commands", "plugin/package commands", "browser"],
+			"releases": [
+				{
+					"sublime_text": ">=4121",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Comment Marks",
+			"details": "https://github.com/maegul/comment_marks",
+			"labels": ["comments", "code navigation"],
+			"author": "maegul",
+			"releases": [
+				{
+					"sublime_text": ">=4050",
+					"tags": true
+				}
+			]
+		},
+		{
+			"details": "https://github.com/ajayexpert/comment-snippet",
+			"labels": ["snippets"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/hachesilva/Comment-Snippets",
 			"labels": ["snippets"],
 			"releases": [
@@ -2160,7 +3272,19 @@
 		},
 		{
 			"name": "CommentBanner",
-			"details": "https://github.com/Gulzt/CommentBanner",
+			"details": "https://github.com/paulvanvulpen/CommentBanner",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CommentFold",
+			"description": "Gives an overview of your comments by folding all other code",
+			"details": "https://github.com/mapsiter/CommentFold",
+			"labels": ["utilities", "code navigation"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2175,6 +3299,17 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Comments-only Color Scheme",
+			"details": "https://github.com/cyevgeniy/sublime-comments-only",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -2199,22 +3334,24 @@
 			]
 		},
 		{
-			"name": "Compadre Ipsum Snippet",
-			"details": "https://github.com/compadre/compadre-ipsum-sublime",
-			"author": "Compadre Ipsum Team",
-			"labels": ["snippets"],
+			"name": "Compare Side-By-Side",
+			"details": "https://github.com/kaste/Compare-Side-By-Side",
+			"labels": ["diff", "compare", "comparison"],
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": "<4000",
+					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4000",
+					"tags": true
 				}
 			]
 		},
 		{
-			"name": "Compare Side-By-Side",
-			"details": "https://github.com/DougTy/sublime-compare-side-by-side",
-			"author": "Doug Ty",
-			"labels": ["diff", "compare", "comparison"],
+			"details": "https://github.com/nexional/CompareBuff",
+			"author": "VK",
+			"labels": ["compare", "comparison", "beyond compare", "diff", "buffer"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2223,8 +3360,52 @@
 			]
 		},
 		{
+			"details": "https://github.com/xalteropsx/CompareHistory",
+			"labels": ["diff", "compare", "comparison", "version-history", "side-by-side"],
+			"releases": [
+				{
+					"sublime_text": ">=3143",
+					"tags": true
+				}
+			]
+		},
+		{
+			"details": "https://github.com/mwei-io/CompareLive",
+			"labels": ["diff", "compare", "productivity", "text manipulation", "utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Compass",
+			"details": "https://github.com/whatwedo/sublime-text-compass",
+			"author": "whatwedo",
+			"labels": ["compass", "scss", "sass", "css", "precompiler", "watch", "css3", "build system", "minify"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Compass Navigator",
+			"details": "https://github.com/kapitanluffy/sublime-compass",
+			"donate": "https://github.com/sponsors/kapitanluffy",
+			"labels": ["code navigation"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Competitive Programming",
-			"details": "https://github.com/egtoneyUK/CompetitiveProgramming/",
+			"details": "https://github.com/egtoney/CompetitiveProgramming",
 			"author": "egtoneyUK",
 			"releases": [
 				{
@@ -2234,8 +3415,75 @@
 			]
 		},
 		{
+			"name": "Competitive Programming Lite",
+			"details": "https://github.com/JameelKaisar/Competitive-Programming-Lite",
+			"labels": ["competitive programming", "competitive coding"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CompetitiveProgrammingParser",
+			"details": "https://github.com/codeuniverse101/CompetitiveProgrammingParser",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Compile Jasper Template",
+			"details": "https://github.com/MettleUp/CompileJasperTemplate",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"platforms": ["osx", "linux"],
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Compile Selected ES6",
 			"details": "https://github.com/xinchaobeta/compile-selected-es6",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CompletePHP",
+			"details": "https://github.com/desean1625/CompletePHP",
+			"author": "Desean1625",
+			"labels": ["auto-complete", "completions", "documentation", "php"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CompleteXmlTag",
+			"details": "https://github.com/neothenil/sublimetext_complete_xml_tag",
+			"labels": ["formatting", "xml"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ComplexBuild",
+			"details": "https://github.com/lucteo/ComplexBuild",
+			"author": "lucteo",
+			"labels": ["build system", "workflow"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2254,6 +3502,18 @@
 			]
 		},
 		{
+			"name": "ComposerPackageInfo",
+			"details": "https://github.com/gh640/SublimeComposerPackageInfo",
+			"author": "Goto Hayato",
+			"labels": ["php", "composer"],
+			"releases": [
+				{
+					"sublime_text": ">=3124",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Compressor",
 			"details": "https://github.com/joernhees/sublime-compressor",
 			"labels": ["compression", "decompress", "gzip"],
@@ -2266,7 +3526,7 @@
 		},
 		{
 			"name": "ComputerCraft Package",
-			"details": "https://github.com/GravityScore/ST2-ComputerCraft-Package",
+			"details": "https://github.com/benanders/ST2-ComputerCraft-Package",
 			"labels": ["language syntax"],
 			"releases": [
 				{
@@ -2276,8 +3536,30 @@
 			]
 		},
 		{
+			"name": "Conda",
+			"details": "https://github.com/mandeep/sublime-text-conda",
+			"labels": ["build system", "snippets", "utilities", "python", "search", "anaconda", "miniconda", "conda"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Conditional ColorSchemes",
+			"details": "https://github.com/enteleform-releases/SublimeText--Conditional-ColorSchemes",
+			"labels": ["color scheme", "automation", "automate"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "ConEmuOpen",
-			"details": "https://github.com/kiliwalk/Sublime_ConEmuOpen",
+			"details": "https://github.com/tianjianchn/Sublime_ConEmuOpen",
 			"labels": ["conemu", "cmd", "windows", "cmd here"],
 			"releases": [
 				{
@@ -2290,6 +3572,7 @@
 		{
 			"name": "Configify",
 			"details": "https://github.com/loganhasson/configify",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2300,11 +3583,15 @@
 		{
 			"name": "Confluence",
 			"details": "https://github.com/mlf4aiur/SublimeConfluence",
-			"homepage": "https://github.com/mlf4aiur/SublimeConfluence",
 			"author": "Kevin Li",
+			"labels": ["confluence", "markdown", "restructuredtext"],
 			"releases": [
 				{
-					"sublime_text": ">=3000",
+					"sublime_text": "3000 - 4214",
+					"tags": "st3-"
+				},
+				{
+					"sublime_text": ">=4215",
 					"tags": true
 				}
 			]
@@ -2312,6 +3599,18 @@
 		{
 			"name": "Conky.tmLanguage",
 			"details": "https://github.com/oliverseal/Conky.tmLanguage",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CoNLL-U",
+			"details": "https://github.com/stephsamson/CoNLL-U.tmLanguage",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2323,7 +3622,7 @@
 			"name": "Console Exec",
 			"details": "https://github.com/joeyespo/sublimetext-console-exec",
 			"author": "Joe Esposito",
-			"labels": ["build", "console", "terminal", "utilities"],
+			"labels": ["build system", "console", "terminal", "utilities"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2332,10 +3631,31 @@
 			]
 		},
 		{
-			"name": "Console Wrap for js",
+			"name": "Console Wrap",
 			"details": "https://github.com/unknownuser88/consolewrap",
 			"author": "David Bekoyan",
-			"labels": ["completion", "auto-complete"],
+			"labels": ["auto-complete", "completions", "debug", "console", "logs", "output", "javascript"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"details": "https://github.com/abathur/constellation",
+			"labels": ["project", "workspace", "utilities", "session", "group"],
+			"releases": [
+				{
+					"sublime_text": ">=3161",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Contao Front-End Snippets",
+			"details": "https://github.com/marcobiedermann/sublime-contao-front-end-snippets",
+			"labels": ["snippets", "cms", "contao", "css", "less", "sass", "scss", "stylus"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2346,7 +3666,6 @@
 		{
 			"name": "Context",
 			"details": "https://github.com/shagabutdinov/sublime-context",
-			"donate": "https://github.com/shagabutdinov/sublime-enhanced/blob/master/readme-donations.md",
 			"labels": ["sublime-enhanced", "utilities"],
 			"releases": [
 				{
@@ -2376,6 +3695,17 @@
 			]
 		},
 		{
+			"name": "Continuous Merge",
+			"details": "https://github.com/vim-zz/sublime-cm-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4075",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/gipsy-king/ControlScroll",
 			"releases": [
 				{
@@ -2385,8 +3715,43 @@
 			]
 		},
 		{
-			"name": "ConvertChineseCharacters",
-			"details": "https://github.com/stormtea123/ConvertChineseCharacters",
+			"name": "ConvCalculate",
+			"details": "https://github.com/convictss/ConvSublimeCalculate",
+			"author": "Convict Yellow (Kailian.Huang)",
+			"labels": ["calculator"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ConvertEpochToDate",
+			"details": "https://github.com/nexional/ConvertEpochToDate",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Converter Studio",
+			"details": "https://github.com/tariksucu/sublime-converter-studio",
+			"homepage": "https://converter.studio",
+			"labels": ["convert", "utilities", "pdf", "markdown", "image", "video"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "ConvertFullHalfWidth",
+			"details": "https://github.com/naoyukik/SublimeConvertFullHalfWidth",
+			"labels": ["japanese", "zenkaku", "hankaku"],
 			"releases": [
 				{
 					"sublime_text": ">3000",
@@ -2405,18 +3770,42 @@
 			]
 		},
 		{
-			"name": "Convoy",
-			"details": "https://github.com/joshbeitler/convoy",
+			"name": "CookLang",
+			"details": "https://github.com/cooklang/CookSublime",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
-					"branch": "master"
+					"tags": true
 				}
 			]
 		},
 		{
 			"name": "Cool",
 			"details": "https://github.com/princjef/sublime-cool-highlighter",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cool & Clear - Color Scheme",
+			"details": "https://github.com/Doodpants/Cool-and-Clear-Color-Scheme",
+			"author": "Karl von Laudermann",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3170",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CoolBase64",
+			"details": "https://github.com/coekuss/CoolBase64-sublime",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2426,11 +3815,23 @@
 		},
 		{
 			"name": "CoolFormat",
-			"details": "https://github.com/akof1314/Sublime-CoolFormat",
-			"labels": ["format", "tidy"],
+			"details": "https://github.com/edokan/Sublime-CoolFormat",
+			"labels": ["formatting", "tidy"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Copy as HTML",
+			"details": "https://github.com/liulex/CopyAsHtml",
+			"labels": ["copy", "html", "clipboard"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": ["windows"],
 					"tags": true
 				}
 			]
@@ -2480,7 +3881,7 @@
 		},
 		{
 			"name": "Copy Filepath With Line Numbers",
-			"details": "https://github.com/theskyliner/CopyFilepathWithLineNumbers",
+			"details": "https://github.com/NickHatBoecker/CopyFilepathWithLineNumbers",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2500,7 +3901,7 @@
 		},
 		{
 			"name": "Copy on Select",
-			"details": "https://github.com/chrifpa/CopyOnSelect",
+			"details": "https://github.com/acdpnk/CopyOnSelect",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -2509,12 +3910,53 @@
 			]
 		},
 		{
+			"name": "Copy Paste Increment",
+			"details": "https://github.com/xvrqt/copy-paste-increment",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Copy Paste Killer",
+			"details": "https://github.com/kyamaguchi/CopyPasteKiller",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Copy Path",
+			"details": "https://github.com/madmaxohyeah/sublime-copy-path",
+			"labels": ["utilities", "clipboard", "json", "yaml", "xml"],
+			"releases": [
+				{
+					"sublime_text": ">=4215",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Copy PHP Namespace",
-			"details": "https://github.com/FrenkyNet/CopyNamespace",
+			"details": "https://github.com/frankdejonge/CopyNamespace",
 			"releases": [
 				{
 					"sublime_text": "<3000",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Copy Python Import",
+			"details": "https://github.com/odiroot/copy_python_import",
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
 				}
 			]
 		},
@@ -2529,20 +3971,18 @@
 			]
 		},
 		{
-			"name": "Copy Relative Path",
-			"details": "https://github.com/bpicolo/CopyRelativePath",
+			"name": "Copy Relative Command",
+			"details": "https://github.com/patoui/CopyRelativeCommand",
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">=4107",
+					"tags": true
 				}
 			]
 		},
 		{
-			"name": "Copy to HipChat",
-			"details": "https://github.com/phlco/CopyToHipChat",
-			"author": "philco",
-			"labels": ["language syntax", "text manipulation", "formatting", "utilities", "code sharing", "hipchat", "remote collaboration"],
+			"name": "Copy Relative Path",
+			"details": "https://github.com/bpicolo/CopyRelativePath",
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2556,19 +3996,6 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
-				}
-			]
-		},
-		{
-			"name": "CopyToSharePointRoot",
-			"details": "https://github.com/eakron/SublimeCopyToSharePointRoot",
-			"author": "eakron",
-			"labels": ["sharepoint"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"platforms": ["windows"],
-					"tags": true
 				}
 			]
 		},
@@ -2593,7 +4020,7 @@
 		{
 			"name": "Coq",
 			"details": "https://github.com/whitequark/Sublime-Coq",
-			"labels": ["syntax"],
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -2602,9 +4029,9 @@
 			]
 		},
 		{
-			"name": "Coral",
-			"details": "https://github.com/coral-framework/sublime-coral",
-			"labels": ["language syntax"],
+			"name": "Core dna snippets",
+			"details": "https://github.com/bwiredagency/core_dna_snippets",
+			"labels": ["snippets"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2613,8 +4040,19 @@
 			]
 		},
 		{
+			"name": "Coreboot syntax",
+			"details": "https://github.com/coreboot/sublime-text-coreboot-syntax",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CoreBuilder",
-			"details": "https://github.com/digoangeline/CoreBuilder_SublimeText",
+			"details": "https://github.com/rodrigoangeline/CoreBuilder_SublimeText",
 			"labels": ["language syntax"],
 			"releases": [
 				{
@@ -2626,7 +4064,7 @@
 		{
 			"name": "Corona Editor",
 			"details": "https://github.com/coronalabs/CoronaSDK-SublimeText",
-			"previous_names": ["Corona SDK"],
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2637,10 +4075,22 @@
 		},
 		{
 			"name": "Cortex",
-			"details": "https://github.com/cortexlang/CortexIDE",
+			"details": "https://github.com/cortoproject/CortexIDE",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cosmos Scope",
+			"details": "https://github.com/KristianHolsheimer/cosmos_scope_sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
 					"tags": true
 				}
 			]
@@ -2656,11 +4106,75 @@
 			]
 		},
 		{
+			"name": "Cottle",
+			"details": "https://github.com/SublimeText/Cottle",
+			"labels": ["completions", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3143",
+					"tags": "3143-"
+				}
+			]
+		},
+		{
+			"name": "CoverMe",
+			"details": "https://github.com/shauryachats/CoverMe",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Cowsay",
 			"details": "https://github.com/adamchainz/SublimeCowsay",
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CP Parser",
+			"details": "https://github.com/hritikchaudhary/CPParser",
+			"labels": ["competitive-programming", "parser"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "cp2k-syntax",
+			"details": "https://github.com/nholmber/cp2k-syntax",
+			"labels": ["language syntax", "linting"],
+			"releases": [
+				{
+					"sublime_text": ">=3084",
+					"tags": "st3-"
+				}
+			]
+		},
+		{
+			"name": "CPP Competitive Programming Snippets",
+			"details": "https://github.com/MeghaSharma21/CPP_Competitive_Programming_Sublime_Snippets",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CppAssistant",
+			"details": "https://github.com/chenmoulaile/Sublime-CppAssistant",
+			"labels": ["c++", "competitive programming", "code completion", "linting"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]
@@ -2676,9 +4190,43 @@
 			]
 		},
 		{
+			"name": "CppFastOlympicCoding",
+			"details": "https://github.com/Jatana/FastOlympicCoding",
+			"labels": ["auto-complete", "linting", "snippets", "testing", "c++"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CppToolkit",
+			"details": "https://github.com/mccartnm/CppToolkitSublimeText",
+			"labels": ["auto-complete", "autodeclare", "refactor", "c++"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CPrettify",
+			"details": "https://github.com/aghontpi/CPrettify-Sublime-text-3",
+			"labels": ["c", "prettify", "cprettify"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"platforms": ["windows"],
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CQ Clientlibs Syntax Highlight",
 			"details": "https://github.com/diestrin/cq-clienltib-sublime-language",
-			"labels": ["cq", "clientlib"],
+			"labels": ["cq", "clientlib", "language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2697,8 +4245,20 @@
 			]
 		},
 		{
-			"name": "Craft Development Snippets",
-			"details": "https://github.com/alecritson/Craft-Sublime-Snippets",
+			"name": "Crackshell",
+			"details": "https://github.com/Crackshell/sublime-text",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3103",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Craft-Twig",
+			"details": "https://github.com/BarrelStrength/Craft-Twig.tmbundle",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2707,11 +4267,23 @@
 			]
 		},
 		{
-			"name": "Craft-Twig",
-			"details": "https://github.com/BarrelStrength/Craft-Twig.tmbundle",
+			"name": "CrafterSama Scheme",
+			"details": "https://github.com/CrafterSama/CrafterSama-Scheme",
+			"labels": ["color scheme"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Crates",
+			"details": "https://github.com/Kerollmops/sublime-crates",
+			"labels": ["completions", "rust"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
 					"tags": true
 				}
 			]
@@ -2749,6 +4321,40 @@
 			]
 		},
 		{
+			"author": "Tomas Barry",
+			"name": "Create WebP Image",
+			"labels": ["webp", "cwebp"],
+			"details": "https://github.com/TomasBarry/Sublime-create-webp-image",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Creeper Reverse Polish Language",
+			"details": "https://github.com/KubeRoot/Sublime-CRPL",
+			"labels": ["language syntax", "completions"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cremisi Color Scheme",
+			"details": "https://github.com/vari-sh/cremisi-sublime",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3149",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/Siddley/Creole",
 			"labels": ["language syntax"],
 			"releases": [
@@ -2761,6 +4367,7 @@
 		{
 			"name": "Crestron",
 			"details": "https://github.com/amclain/sublime-crestron",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2769,13 +4376,69 @@
 			]
 		},
 		{
-			"name": "Crontab Syntax",
-			"details": "https://github.com/clarkewd/SublimeCrontab",
-			"labels": ["language syntax"],
+			"name": "Criollo Color Scheme",
+			"labels": ["color scheme"],
+			"details": "https://github.com/aranajhonny/criollo",
 			"releases": [
 				{
 					"sublime_text": "*",
 					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cristina Color Scheme",
+			"details": "https://github.com/edgarMejia/Cristina-ColorScheme",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Crollow",
+			"details": "https://github.com/purefan/crollow",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true,
+					"platforms": "*"
+				}
+			]
+		},
+		{
+			"name": "Crontab",
+			"details": "https://github.com/michaelblyons/SublimeSyntax-Crontab",
+			"labels": ["language syntax", "completions", "cron", "crontab"],
+			"releases": [
+				{
+					"sublime_text": "<3000",
+					"tags": "version/st2/"
+				},
+				{
+					"sublime_text": "3000 - 3155",
+					"tags": "version/st3.0/"
+				},
+				{
+					"sublime_text": "3156 - 4085",
+					"tags": "version/st3/"
+				},
+				{
+					"sublime_text": ">=4086",
+					"tags": "version/st4/"
+				}
+			]
+		},
+		{
+			"name": "Cross",
+			"details": "https://github.com/chancedai/sublime-cross",
+			"author": "Chance Dai",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"branch": "master"
 				}
 			]
 		},
@@ -2791,11 +4454,21 @@
 		},
 		{
 			"name": "Crystal",
-			"details": "https://github.com/crystal-lang/sublime-crystal",
-			"labels": ["crystal"],
+			"details": "https://github.com/crystal-lang-tools/sublime-crystal",
+			"labels": ["crystal", "language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CS-Script",
+			"details": "https://github.com/oleg-shilo/cs-script-sublime",
+			"releases": [
+				{
+					"sublime_text": ">=3000",
 					"tags": true
 				}
 			]
@@ -2807,6 +4480,52 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "CSharpier",
+			"details": "https://github.com/mkonstapel/sublime-text-csharpier-plugin",
+			"labels": ["formatting"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "cslint",
+			"details": "https://github.com/cslint/sublime-cslint",
+			"labels": ["code style", "formatting", "linting"],
+			"author": "molee1905",
+			"releases": [
+				{
+					"sublime_text": ">=3124",
+					"platforms": ["osx"],
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CSON Converter",
+			"details": "https://github.com/idleberg/sublime-cson-converter",
+			"labels": ["converter", "cson", "json"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CsoundSyntax",
+			"details": "https://github.com/nikhilsinghmus/CsoundST3",
+			"labels": ["csound", "music", "sound", "audio", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
 				}
 			]
 		},
@@ -2832,16 +4551,6 @@
 			]
 		},
 		{
-			"name": "CSS Color Converter",
-			"details": "https://github.com/TheDutchCoder/ColorConvert",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "CSS Colors",
 			"details": "https://github.com/idleberg/CSS-Colors",
 			"labels": ["snippets", "css"],
@@ -2855,7 +4564,7 @@
 		{
 			"name": "CSS Comments",
 			"details": "https://github.com/brenopolanski/css-comments-sublime-snippets",
-			"labels": ["css", "comments", "idiomatic-css", "snippets"],
+			"labels": ["snippets", "css", "comments", "idiomatic-css"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2887,7 +4596,7 @@
 		{
 			"name": "CSS Format",
 			"details": "https://github.com/mutian/Sublime-CSS-Format",
-			"labels": ["css", "formatting"],
+			"labels": ["formatting", "css"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2896,9 +4605,31 @@
 			]
 		},
 		{
+			"name": "CSS Grid Snippets",
+			"details": "https://github.com/antenando/css-grid-sublime-snippets",
+			"labels": ["snippets", "css"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "CSS Intellisense",
+			"details": "https://github.com/id-sakurata/CSS-Intellisense",
+			"labels": ["auto-complete", "snippets", "css"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CSS Less(ish)",
 			"details": "https://github.com/kizza/CSS-Less-ish",
-			"labels": ["css", "formatting", "precompiler"],
+			"labels": ["formatting", "css", "precompiler"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -2960,6 +4691,16 @@
 			]
 		},
 		{
+			"name": "CSS Table of Contents",
+			"details": "https://github.com/dingo-d/CSS-Table-of-Contents",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CSS To SASS And Stylus Converter",
 			"details": "https://github.com/lnikell/css-converter",
 			"releases": [
@@ -2992,8 +4733,8 @@
 		},
 		{
 			"name": "CSS3",
-			"details": "https://github.com/y0ssar1an/CSS3",
-			"labels": ["language syntax", "completions", "auto-complete", "reset", "linting"],
+			"details": "https://github.com/ryboe/CSS3",
+			"labels": ["auto-complete", "completions", "language syntax", "linting", "reset"],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -3002,19 +4743,23 @@
 			]
 		},
 		{
-			"name": "CSS3_Syntax",
-			"details": "https://github.com/y0ssar1an/CSS3_Syntax",
+			"name": "CSScheme",
+			"labels": ["color scheme editing"],
+			"details": "https://github.com/FichteFoll/CSScheme",
 			"releases": [
 				{
+					"sublime_text": ">=3000",
+					"tags": "v"
+				},
+				{
 					"sublime_text": "<3000",
-					"tags": true
+					"tags": "st2-v"
 				}
 			]
 		},
 		{
 			"name": "CSScomb",
 			"details": "https://github.com/csscomb/sublime-csscomb",
-			"previous_names": ["CSScomb.js", "CSScomb JS"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -3106,6 +4851,17 @@
 			]
 		},
 		{
+			"name": "CSSO",
+			"details": "https://github.com/1000ch/Sublime-csso",
+			"labels": ["formatting", "css"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CSSOrder",
 			"details": "https://github.com/lightningtgc/sublime-cssorder",
 			"releases": [
@@ -3140,6 +4896,16 @@
 			]
 		},
 		{
+			"name": "CSV Record View",
+			"details": "https://github.com/mrp130/csv-record-view",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "CTags",
 			"details": "https://github.com/SublimeText/CTags",
 			"releases": [
@@ -3160,17 +4926,8 @@
 			]
 		},
 		{
-			"details": "https://github.com/jmacpherson/CthulhuDolorem",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "Ctranslator tool",
-			"details": "https://github.com/lovesnow/ctranslator-sublime3-plugin",
+			"details": "https://github.com/smallevilbeast/ctranslator-sublime3-plugin",
 			"labels": ["utilities"],
 			"releases": [
 				{
@@ -3182,6 +4939,7 @@
 		{
 			"name": "Cube2Media Color Scheme",
 			"details": "https://github.com/electricgraffitti/sublime-theme-Cube2",
+			"labels": ["color scheme"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -3203,7 +4961,7 @@
 		{
 			"name": "Cucumber",
 			"details": "https://github.com/drewda/cucumber-sublime-bundle",
-			"labels": ["language syntax"],
+			"labels": ["language syntax", "cucumber"],
 			"releases": [
 				{
 					"sublime_text": "<3000",
@@ -3226,8 +4984,20 @@
 			]
 		},
 		{
+			"name": "Cucumber Snippets e Highlight em Inglês",
+			"details": "https://github.com/RobertoPegoraro/cucumber-snippets-highlight-english",
+			"labels": ["language syntax", "cucumber"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Cucumber Snippets e Highlight em Português",
 			"details": "https://github.com/RobertoPegoraro/cucumber-snippets-highlight-portugues",
+			"labels": ["language syntax", "cucumber"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -3268,19 +5038,21 @@
 			]
 		},
 		{
-			"name": "CUE Sheet",
-			"details": "https://github.com/relikd/CUE-Sheet_sublime",
+			"name": "CUE",
+			"details": "https://gitlab.com/patopest/Sublime-Text-Cuelang-Syntax",
 			"labels": ["language syntax"],
+			"author": "patopesto",
 			"releases": [
 				{
-					"sublime_text": "*",
-					"branch": "master"
+					"sublime_text": ">=4107",
+					"tags": true
 				}
 			]
 		},
 		{
-			"name": "Curly Syntax Definition",
-			"details": "https://github.com/medcat/CurlySyntaxDefinition",
+			"name": "CUE Sheet",
+			"details": "https://github.com/relikd/CUE-Sheet_sublime",
+			"labels": ["language syntax"],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -3289,12 +5061,46 @@
 			]
 		},
 		{
-			"name": "Current Scope",
-			"details": "https://github.com/gumuz/currentscope",
+			"name": "Cuneiform",
+			"details": "https://github.com/joergen7/cuneiform-sublime",
+			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Cup",
+			"details": "https://github.com/alin23/Cup",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Curly Syntax Definition",
+			"details": "https://github.com/medcat/CurlySyntaxDefinition",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Curry Syntax Highlighting",
+			"details": "https://github.com/jpsikorra/curry_syntax_highlight",
+			"labels": ["curry", "language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		},
@@ -3304,6 +5110,16 @@
 				{
 					"sublime_text": "*",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Custom Buffer Name",
+			"details": "https://github.com/kaxing/sublime-custom-buffer-name",
+			"releases": [
+				{
+					"sublime_text": ">=4050",
+					"tags": true
 				}
 			]
 		},
@@ -3359,11 +5175,22 @@
 		},
 		{
 			"name": "Cuttlefish",
-			"details": "https://github.com/igpay/Cuttlefish",
+			"details": "https://github.com/csun/Cuttlefish",
 			"releases": [
 				{
 					"sublime_text": ">=3000",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "CWL Syntax Highlighting",
+			"details": "https://github.com/manabuishii/sublime-cwl-syntax",
+			"labels": ["language syntax", "cwl"],
+			"releases": [
+				{
+					"sublime_text": ">=3092",
+					"tags": true
 				}
 			]
 		},
@@ -3390,11 +5217,12 @@
 		},
 		{
 			"name": "Cypher",
-			"details": "https://github.com/kollhof/sublime-cypher",
+			"details": "https://github.com/fulguritude/cypher-sublime-syntax",
+			"labels": ["language syntax"],
 			"releases": [
 				{
-					"sublime_text": "<3000",
-					"branch": "master"
+					"sublime_text": ">=3092",
+					"tags": true
 				}
 			]
 		},
@@ -3413,11 +5241,20 @@
 			"name": "Cython+",
 			"details": "https://github.com/petervaro/python",
 			"labels": ["language syntax"],
-			"previous_names": ["Modern Cython"],
 			"releases": [
 				{
 					"sublime_text": "*",
 					"branch": "cython"
+				}
+			]
+		},
+		{
+			"name": "Cytora Colour Scheme",
+			"details": "https://github.com/benomahony/cytora_colour_scheme",
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
 				}
 			]
 		}
